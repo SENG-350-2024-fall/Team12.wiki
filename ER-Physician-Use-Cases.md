@@ -23,3 +23,4 @@
 | Steps | 1. Navigate to View Patient Queue <br/> 2. Select desired Patient <br/> 3. Select View Patient Health History |
 | Variations | Physician must also be able to view Health History of Patient's not currently admitted into the Patient Queue |
 | Issues | Need to implement Database that stores Patient Health History |
+
