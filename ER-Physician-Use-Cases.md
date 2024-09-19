@@ -36,8 +36,6 @@
 | --- | --- |
 | Description | Physician has treated Patient, needs to provide follow up instructions that the Patient can view in MisterED System |
 | Actors | ER Physician|
-| Assumptions | - Physician is logged in as valid user <br/>- Patient has completed ER Visit |
-| Steps | 1. Open  |
-| Variations (Optional) | Any variations in the steps of a use case |
-| Non - Functional (Optional) | List of non-functional requirements that the use case must meet |
-| Issues | List of issues that remain to be resolved |
+| Assumptions | - Physician is logged in as valid user <br/>- Physician has Patient's ER Visit Session Open<br/>- Patient has been sufficiently treated and is ready to be discharged from ER |
+| Steps | 1. Select Add Follow-Up Instructions <br/> 2. Write notes for Patient to view <br/> 3. Save Instructions to Patient's ER Visit Session |
+| Issues | Need to implement system for managing active Patient Visit Session |
