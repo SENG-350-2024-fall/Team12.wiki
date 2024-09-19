@@ -1,4 +1,4 @@
-**Use Case:** Create Account/Login
+**Use Case:** Create Account/Login \n
 **Description:** Register with the Mister ED by creating an account and have the ability to access your account with user login details.
 **Actor:** Patient
 **Assumptions:** Users have a means to access Mister ED ( WiFi, computer)
