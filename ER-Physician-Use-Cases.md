@@ -32,3 +32,12 @@
 | Steps | 1. Physician opens notes for Patient's Visit Session <br/> 2. Physician and Patient discuss Patient's condition <br/>3. Physician logs conversation details and observations into Patient's Visit Notes <br/> 4. Physician saves Visit Notes <br/>5. Patient's Visit Notes are saved under Patient's Health History in MisterED System |
 | Issues | Need to implement system for creating active Patient Visit Session |
 
+| Use Case | Physician_Sends_Patient_Follow_Up_Instructions |
+| --- | --- |
+| Description | Physician has treated Patient, needs to provide follow up instructions that the Patient can view in MisterED System |
+| Actors | ER Physician|
+| Assumptions | - Physician is logged in as valid user <br/>- Patient has completed ER Visit |
+| Steps | 1. Open  |
+| Variations (Optional) | Any variations in the steps of a use case |
+| Non - Functional (Optional) | List of non-functional requirements that the use case must meet |
+| Issues | List of issues that remain to be resolved |
