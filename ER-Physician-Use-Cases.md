@@ -29,6 +29,5 @@
 | Description | Physician writes notes during Patient's visit, to be logged under Patient's Health History in MisterED System |
 | Actors | Physician |
 | Assumptions | - Physician is logged in as valid user <br/>- Patient is currently visiting ER |
-| Steps | 1. Physician opens notes for Patient's Visit Session <br/> 2. Physician and Patient discuss Patient's condition <br/>3. Physician logs conversation details and observations into Patient's Visit Notes <br/> 4. Physician saves Visit Notes <br/>
-5. Patient's Visit Notes are saved under Patient's Health History in MisterED System |
+| Steps | 1. Physician opens notes for Patient's Visit Session <br/> 2. Physician and Patient discuss Patient's condition <br/>3. Physician logs conversation details and observations into Patient's Visit Notes <br/> 4. Physician saves Visit Notes <br/>5. Patient's Visit Notes are saved under Patient's Health History in MisterED System |
 | Issues | Need to implement system for creating active Patient Visit Session |
