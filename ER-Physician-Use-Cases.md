@@ -12,5 +12,14 @@
 | Description | ER Physician navigates to notes from Patient's Triage to prepare for Patient's visit |
 | Actors | ER Physician |
 | Assumptions | - Physician is logged in as valid user <br/>- Patient has been triaged and notes have been logged by Nurse |
-| Steps | 1. Navigate to View Patient Queue <br/> 2. Select desired Patient for viewing |
+| Steps | 1. Navigate to View Patient Queue <br/> 2. Select desired Patient <br/> 3. Select View Patient Triage Info |
 | Issues | Must ensure Patient's Triage info being logged is a requirement for admittance into the Patient Queue |
+
+| Use Case | Physician_Views_Patient's_Health_History |
+| --- | --- |
+| Description | ER Physician is able to select a Patient from the Patient Queue and view that Patient's Health history to prepare for or assist in a Patient's ER visit |
+| Actors | ER Physician |
+| Assumptions | - Physician is logged in as valid user <br/>- Patient has valid Health History logged in the MisterED System |
+| Steps | 1. Navigate to View Patient Queue <br/> 2. Select desired Patient <br/> 3. Select View Patient Health History |
+| Variations | Physician must also be able to view Health History of Patient's not currently admitted into the Patient Queue |
+| Issues | Need to implement Database that stores Patient Health History |
