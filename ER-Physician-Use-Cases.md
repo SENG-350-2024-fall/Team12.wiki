@@ -4,6 +4,5 @@
 | Actors | ER Physician |
 | Assumptions | - ER Physician is logged in as valid user <br/>- Patient Queue is populated |
 | Steps | 1. Select View Patient Queue <br/> 2. Select desired ER branch |
-| Variations (Optional) | Any variations in the steps of a use case |
-| Non - Functional (Optional) | List of non-functional requirements that the use case must meet |
+| Non - Functional (Optional) | Must be fast as Physicians don't have much time in between Patients |
 | Issues | List of issues that remain to be resolved |
