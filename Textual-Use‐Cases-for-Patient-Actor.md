@@ -22,19 +22,8 @@ regarding symptoms to determine best next steps |
 | Actors     | Patient              |
 | Assumptions | - Users have the means to access Mister ED (WiFi, computer) <br> - Users already have an account with Mister ED |
 | Steps      | 1. Search for Mister ED in the browser <br> 2. Log In <br>&emsp;&emsp; - Enter username and password <br> 3. Select virtual triage <br> 4. Answer questions about symptoms. <br> 5. IF result is severe THEN <br>&emsp;&emsp; 5.1 Go to the emergency department <br> ELSE <br>&emsp;&emsp; 5.2 Go to a primary care clinic within 24 hours <br>&emsp;&emsp; 5.3. Schedule an appointment with a health care provider <br>&emsp;&emsp;5.4. Try home treatment, or over-the-counter medication <br>&emsp;&emsp;5.5. Other |
-| Non - Functional (Optional) | Scalability: Support 2,600 visits [1] <br>
-Performance: Must provide a 3-second or less 
-response time <br>
-Reliability: Function must perform without failure in
-90 percent of use cases during a month <br>
-Availability: Function should be available 100
-percent of the time during the month <br>
-Security: Must comply with PIPEDA and PIPA, or
-province equivalent act <br> |
-| Issues | How is the virtual triage conducted (ex. purely AI
-or nurse-driven)? <br>
-How does the patient proceed to the ED, and how
-are they processed? |
+| Non - Functional (Optional) | Scalability: Support 2,600 visits [1] <br> Performance: Must provide a 3-second or less response time <br> Reliability: Function must perform without failure in 90 percent of use cases during a month <br> Availability: Function should be available 100 percent of the time during the month <br> Security: Must comply with PIPEDA and PIPA, or province equivalent act |
+| Issues | How is the virtual triage conducted (ex. purely AI or nurse-driven)? <br> How does the patient proceed to the ED, and how they processed? |
 
 
 [1] K. Ho et al.,“Health system use and outcomes of urgently triaged callers to a nurse-managed
