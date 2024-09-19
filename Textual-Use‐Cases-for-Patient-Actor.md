@@ -12,5 +12,5 @@
 > > Enter contact information
 > > Create password and username
 3.Log In
-> Enter username and password
+> Enter username and password.
 **Variations:** Users may not have their health card number and can enter this in person if needed.
