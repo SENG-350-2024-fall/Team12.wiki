@@ -39,3 +39,13 @@ Sept. 15, 2024. Doi:10.9778. [Online]. Available: https://www.cmajopen.ca/conten
 | Assumptions | - Users have the means to access Mister ED (WiFi, computer) <br> - Users have an account with Mister ED <br> - Users have completed the virtual triage|
 | Steps      | 1. Search for Mister ED in the browser <br> 2. Sign Up <br>3. IF the results of the triage say to go to the ER THEN <br>&emsp;&emsp; 3.1 Enter Queue button will appear and users can click it<br> ELSE <br>&emsp;&emsp; 3.2 Users can click the view alternatives button that is produced based on triage results. |
 | Issues | Will users be able to see alternatives even if they should go to the ER? |
+
+
+| Use Case   | Check Queue Status |
+|------------|----------------------|
+| Description | Users can check if it is time for them to go to the ER  |
+| Actors     | Patient              |
+| Assumptions | - Users completed the Virtual Triage and entered the waiting queue.|
+| Steps      | 1. Search for Mister ED in the browser <br> 2. Sign Up <br>3. Click "Check Queue Status" button.|
+| Non - Functional (Optional) | The Queue status must be real-time and updated immediately after any change has been made.| 
+| Issues | Will users have the option to leave the queue?|
