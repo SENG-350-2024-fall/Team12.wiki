@@ -30,3 +30,12 @@ regarding symptoms to determine best next steps |
 telephone service for provincial health information after initiation of supplemental virtual physician
 assessment: a descriptive study,” cmajOPEN, vol. 11, no. 3, pp. 459-465, May 2023. Accessed:
 Sept. 15, 2024. Doi:10.9778. [Online]. Available: https://www.cmajopen.ca/content/11/3/E459
+
+
+| Use Case   | Enter Queue or see Alternative Health Solutions |
+|------------|----------------------|
+| Description | After completing the Virtual Triage users can enter a waiting queue to be seen at the ER or view alternative solutions offered by the Virtual Triage if it is deemed not necessary to go to the ED  |
+| Actors     | Patient              |
+| Assumptions | Users have the means to access Mister ED (WiFi, computer) <br> Users have an account with Mister ED <br> users have completed virtual triage|
+| Steps      | 1. Search for Mister ED in the browser <br> 2. Sign Up <br> IN PARALLEL <br>&emsp;&emsp; - Enter name <br>&emsp;&emsp; - Enter health care number <br>&emsp;&emsp; - Enter contact information <br>&emsp;&emsp; - Create password and username <br> 3. Log In <br>&emsp;&emsp; - Enter username and password |
+| Variations (Optional) | Users may not have their health card number and can enter this in person if needed. |
