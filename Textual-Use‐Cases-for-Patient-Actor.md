@@ -11,12 +11,18 @@
 1. Search for Mister ED in the browser
 2. Sign Up
 > IN PARALLEL
-> > Enter name
-> > Enter health care number
-> > Enter location
-> > Enter contact information
-> > Create password and username
-3.Log In
+> > Enter name  
+
+> > Enter health care number  
+
+> > Enter location  
+
+> > Enter contact information  
+
+> > Create password and username  
+
+3.Log In  
+
 > Enter username and password.
 
  
