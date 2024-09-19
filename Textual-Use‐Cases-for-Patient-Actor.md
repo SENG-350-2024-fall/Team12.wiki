@@ -37,5 +37,5 @@ Sept. 15, 2024. Doi:10.9778. [Online]. Available: https://www.cmajopen.ca/conten
 | Description | After completing the Virtual Triage users can enter a waiting queue to be seen at the ER or view alternative solutions offered by the Virtual Triage if it is deemed not necessary to go to the ED  |
 | Actors     | Patient              |
 | Assumptions | - Users have the means to access Mister ED (WiFi, computer) <br> - Users have an account with Mister ED <br> - Users have completed the virtual triage|
-| Steps      | 1. Search for Mister ED in the browser <br> 2. Sign Up <br>3. IF the results of the triage say to go to the ER THEN <br> 3.1 Enter Queue button will appear and users can click it<br> ELSE <br> 3.2 Users can click the view alternatives button that is produced based on triage results. |
+| Steps      | 1. Search for Mister ED in the browser <br> 2. Sign Up <br>3. IF the results of the triage say to go to the ER THEN <br>&emsp;&emsp; 3.1 Enter Queue button will appear and users can click it<br> ELSE <br>&emsp;&emsp; 3.2 Users can click the view alternatives button that is produced based on triage results. |
 | Issues | Will users be able to see alternatives even if they should go to the ER? |
