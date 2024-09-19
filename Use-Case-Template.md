@@ -2,6 +2,7 @@ Use Case Template
 
 
 | Use Case | Use case identifier and reference number and modification history |
+| --- | --- |
 | Description | Goal to be achieved by use case and sources for requirement |
 | Actors | List of actors involved in use case |
 | Assumptions | Conditions that must be true for use case to terminate successfully |
