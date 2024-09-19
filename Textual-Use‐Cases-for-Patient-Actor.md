@@ -17,10 +17,34 @@
 
 | Use Case   | Complete Virtual Triage |
 |------------|----------------------|
-| Description | Allow users the ability to check the current state/capacity of nearby ER's |
+| Description | Patients are prompted to answer questions
+regarding symptoms to determine best next steps |
 | Actors     | Patient              |
 | Assumptions | - Users have the means to access Mister ED (WiFi, computer) <br> - Users already have an account with Mister ED |
-| Steps      | 1. Search for Mister ED in the browser <br> 2. Log In <br>&emsp;&emsp; - Enter username and password <br> 3. Navigate to "see ER capacity" page. <br>&emsp;&emsp; - Enter your location <br>&emsp;&emsp; - Enter desired radius <br> 4. Click on the displayed nearby ERs to see the capacity. |
-| Variations (Optional) | Any variations in the steps of a use case |
-| Non - Functional (Optional) | List of non-functional requirements that the use case must meet |
-| Issues | List of issues that remain to be resolved |
+| Steps      | 1. Search for Mister ED in the browser <br> 2. Log In <br>&emsp;&emsp; - Enter username and password <br> 3. Select virtual triage <br> 4. Answer questions about symptoms. <br> 5. IF result is severe THEN <br>&emsp;&emsp; 5.1 Go to the emergency department
+(ED) ELSE <br>&emsp;&emsp; 5.2 Go to a primary care clinic (GP)
+within 24 hours <br>&emsp;&emsp;
+5.3. Schedule an appointment with a
+health care provider <br>&emsp;&emsp;
+5.4. Try home-treatment, or
+over-the-counter medication <br>&emsp;&emsp;
+5.5. Other <br>&emsp;&emsp; |
+| Non - Functional (Optional) | Scalability: Support 2,600 visits [1] <br>
+Performance: Must provide a 3-second or less 
+response time <br>
+Reliability: Function must perform without failure in
+90 percent of use cases during a month <br>
+Availability: Function should be available 100
+percent of the time during the month <br>
+Security: Must comply with PIPEDA and PIPA, or
+province equivalent act <br> |
+| Issues | How is the virtual triage conducted (ex. purely AI
+or nurse-driven)? <br>
+How does the patient proceed to the ED, and how
+are they processed? |
+
+
+[1] K. Ho et al.,“Health system use and outcomes of urgently triaged callers to a nurse-managed
+telephone service for provincial health information after initiation of supplemental virtual physician
+assessment: a descriptive study,” cmajOPEN, vol. 11, no. 3, pp. 459-465, May 2023. Accessed:
+Sept. 15, 2024. Doi:10.9778. [Online]. Available: https://www.cmajopen.ca/content/11/3/E459
