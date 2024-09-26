@@ -59,19 +59,18 @@
 | Steps      |  |
 | Issue |  |
 
+| Use Case  | Authenticate Credentials |
+|------------|----------------------|
+| Description | When accessing certain content in the system, the administrator is prompted to authenticate their account to prevent improper use. |
+| Actors     | System Administrators (primary) <br> Mister Ed |
+| Assumptions | Admin has the necessary tools to authenticate their account |
+| Steps      |  |
+| Issue |  |
 
 | Use Case Extension  | Invalid_Credentials **extends** Login |
 |------------|----------------------|
 | Description | Deals with the assumption that the system administrator logs into the Mister Ed system successfully. |
 | Actors     | System Administrators (primary) <br> Mister Ed |
 | Assumptions | System admin entered incorrect credentials |
-| Steps      |  |
-| Issue |  |
-
-| Use Case Inclusion | Login, Manage_Content **includes** Authenticate Credentials |
-|------------|----------------------|
-| Description | When accessing certain content in the system, the administrator is prompted to authenticate their account to prevent improper use. |
-| Actors     | System Administrators (primary) <br> Mister Ed |
-| Assumptions | Admin has the necessary tools to authenticate their account |
 | Steps      |  |
 | Issue |  |
