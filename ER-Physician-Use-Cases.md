@@ -43,3 +43,11 @@
 | Assumptions | - Physician is logged in as valid user <br/>- Physician has Patient's ER Visit Session Open<br/>- Patient has been sufficiently treated and is ready to be discharged from ER |
 | Steps | 1. Select Add Follow-Up Instructions <br/> 2. Write notes for Patient to view <br/> 3. Save Instructions to Patient's ER Visit Session |
 | Issues | Need to implement system for managing active Patient Visit Session |
+
+| Use Case   | Create Account/Login |
+|------------|----------------------|
+| Description | Register with the Mister ED by creating an account and have the ability to access your account with user login details. |
+| Actors     | Patient              |
+| Assumptions | Users have the means to access Mister ED (WiFi, computer) |
+| Steps      | 1. Search for Mister ED in the browser <br> 2. Sign Up <br> IN PARALLEL <br>&emsp;&emsp; - Enter name <br>&emsp;&emsp; - Enter health care number <br>&emsp;&emsp; - Enter contact information <br>&emsp;&emsp; - Create password and username <br> 3. Log In <br>&emsp;&emsp; - Enter username and password |
+| Variations (Optional) | Users may not have their health card number and can enter this in person if needed. |
