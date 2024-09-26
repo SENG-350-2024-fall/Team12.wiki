@@ -14,7 +14,7 @@
 | Actors     | System Administrators (primary) <br> Mister Ed |
 | Assumptions | System admin is logged in |
 | Steps      | 1. Click on Analytics Dashboard <br> 2. View the key performance indicators and metrics <br> 3. IF a KPI is underperforming THEN <br>&emsp;&emsp; 3.1 Run a diagnostic <br>&emsp;&emsp; 3.2 Address the issue |
-| Variation | 3.2 The administrator may directly fix the issue, <b>or<b> open a ticket |
+| Variation | 3.2 The administrator may directly fix the issue, <b>or</b> open a ticket |
 | Issues | Is the KPI performance due to third-party applications? Is there a way to distinguish? <br> How would the issue be resolved? |
 
 | Use Case   | Run_System_Diagnostics |
