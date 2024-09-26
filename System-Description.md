@@ -7,4 +7,4 @@ A Patient is expected to create an account and enter details about themselves su
 
 Mister Ed allows the nurse to update the availability of the ED, assess registered patients through a virtual triage and, if necessary, an in person triage, log notes for the physician to review, and then provide patient with instructions on what to do next, such as visit the ED, go to a primary care clinic, take over the counter medication, or contact the nurse hotline over the phone.
 
-
+The administrator is responsible for coordinating and communicating amongst health care providers to ensure patients receive the highest quality of patient care and service. When using the system, they will be responsible for keeping the patient’s health information and visit history, modifying content, monitoring key performance indicators, troubleshooting system issues, and opening or addressing tickets.
