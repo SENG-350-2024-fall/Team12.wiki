@@ -1,3 +1,6 @@
+
+![image](https://github.com/user-attachments/assets/859bc189-3e9a-4ba9-94b1-7db9e15e19f1)
+
 | Use Case   | Manage_Content |
 |------------|----------------------|
 | Description | System administrators can add/edit/remove content in the system. Content includes users and their account, computers, databases, etc. |
