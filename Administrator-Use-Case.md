@@ -41,3 +41,37 @@
 | Assumptions | System admin is logged in <br> The issue encountered is not currently open |
 | Steps      | 1. Admin navigates to open a new ticket <br> 2. Admin describes the exact steps to recreate the issue, including environment <br> 3. Admin submits the ticket <br> 4. Software Engineer recreates issue <br> 5. Software Engineer fixes issue |
 | Issue | How does someone know that the issue has not been previously reported? |
+
+
+| Use Case   | Login |
+|------------|----------------------|
+| Description | The system administrator can securely log in to their Mister Ed account to complete some of their work tasks. |
+| Actors     | System Administrators (primary) <br> Mister Ed |
+| Assumptions |  |
+| Steps      |  |
+| Issue |  |
+
+| Use Case   | Logout |
+|------------|----------------------|
+| Description | The system administrator can log out of their Mister Ed account after finishing their work. |
+| Actors     | System Administrators (primary) <br> Mister Ed |
+| Assumptions |  |
+| Steps      |  |
+| Issue |  |
+
+
+| Use Case   | Invalid_Credentials <b>extends</b> Login |
+|------------|----------------------|
+| Description |  |
+| Actors     | System Administrators (primary) <br> Mister Ed |
+| Assumptions | System admin entered incorrect credentials |
+| Steps      |  |
+| Issue |  |
+
+| Use Case   | Authenticate Credentials |
+|------------|----------------------|
+| Description | When accessing certain content in the system, the administrator is prompted to authenticate their account to prevent improper use. |
+| Actors     | System Administrators (primary) <br> Mister Ed |
+| Assumptions | Admin has the necessary tools to authenticate their account |
+| Steps      |  |
+| Issue |  |
