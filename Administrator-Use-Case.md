@@ -27,7 +27,7 @@
 
 | Use Case   | Run_System_Diagnostics |
 |------------|----------------------|
-| Description | System administrators routinely runs a system diagnostic for preventative measures and recognize faults. |
+| Description | System administrators routinely runs a system diagnostic as a preventative measure, and recognize errors faults. |
 | Actors     | System Administrators (primary) <br> Mister Ed |
 | Assumptions | System admin is logged in |
 | Steps      | 1. Admin runs system diagnoses <br> 2. IF an issue is found THEN <br>&emsp;&emsp; 2.1 Admin addresses the issue |
