@@ -14,7 +14,7 @@
 | Description | System administrators can display, track, and analyze key performance indicators (KPI). |
 | Actors     | System Administrators (primary). <br> Mister Ed. |
 | Assumptions | System admin is logged in |
-| Steps      | 1. Click on Analytics Dashboard <br> 2. View the key performance indicators and metrics <br> 3. IF a KPI is underperforming THEN <br>&emsp;&emsp; 3.1 Run a diagnostic the issue <br?&emsp;&emsp; 3.2 Fix the issue |
+| Steps      | 1. Click on Analytics Dashboard <br> 2. View the key performance indicators and metrics <br> 3. IF a KPI is underperforming THEN <br>&emsp;&emsp; 3.1 Run a diagnostic the issue <br>&emsp;&emsp; 3.2 Fix the issue |
 | Issues | Is the KPI performance due to third-party applications? |
 
 | Use Case   | Run_System_Diagnostics |
