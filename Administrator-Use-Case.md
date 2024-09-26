@@ -1,15 +1,23 @@
-| Use Case   | Update_User_Information |
+| Use Case   | Manage_Content |
 |------------|----------------------|
 | Description | System administrators can add/edit/remove content in the system. Content includes users and their account, computers, databases, etc. |
 | Actors     | System Administrators (primary). <br> Mister Ed. |
 | Assumptions | System admin is credentialed. <br> System admin has permissions to modify content. <br> System admin is logged in |
-| Steps      | 1. <br> 2. Sign Up <br> IN PARALLEL <br>&emsp;&emsp; - Enter name <br>&emsp;&emsp; - Enter health care number <br>&emsp;&emsp; - Enter contact information <br>&emsp;&emsp; - Create password and username <br> 3. Log In <br>&emsp;&emsp; - Enter username and password |
-| Variations (Optional) | Users may not have their health card number and can enter this in person if needed. |
+| Steps      | 1. Navigate to content to be modified in the system <br> 2. Select the found user <br> 3. Configure the content |
+| Issues |  |
 
-| Use Case   | View_Analytics_Dashboard |
+| Use Case   | View_Metrics |
 |------------|----------------------|
 | Description | System administrators can display, track, and analyze key performance indicators (KPI). |
 | Actors     | System Administrators (primary). <br> Mister Ed. |
 | Assumptions | System admin is logged in |
-| Steps      | 1. Click on Analytics Dashboard <br> 2. View the key performance indicators and metrics <br> 3. IF a KPI is underperforming THEN <br>&emsp;&emsp; 3.1 Address the issue |
+| Steps      | 1. Click on Analytics Dashboard <br> 2. View the key performance indicators and metrics <br> 3. IF a KPI is underperforming THEN <br>&emsp;&emsp; 3.1 Run a diagnostic the issue <br?&emsp;&emsp; 3.2 Fix the issue |
+| Issues | Is the KPI performance due to third-party applications? |
+
+| Use Case   | Run_System_Diagnostics |
+|------------|----------------------|
+| Description | System administrators may run system diagnostics  |
+| Actors     | System Administrators (primary). <br> Mister Ed. |
+| Assumptions | System admin is logged in |
+| Steps      | 1. Find the user to manage <br> 2. Select the user upon finding <br> 3. Configure the user  <br>&emsp;&emsp; 3.1 Address the issue |
 | Variations (Optional) | Users may not have their health card number and can enter this in person if needed. |
