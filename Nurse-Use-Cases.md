@@ -1,3 +1,5 @@
+![image](https://github.com/user-attachments/assets/60b6e042-9924-409a-9751-c3d0c27933c8)
+
 | Use Case | Conduct_Virtual_Triage |
 |--|--|
 | Description | Nurse assesses patients online |
@@ -23,7 +25,6 @@
 | Actors | Nurse |
 | Assumptions | Nurse can access Mister Ed and is logged in <br> Nurse has access to current ED availability |
 | Steps | 1. Nurse navigates to ED availability page <br> 2. Nurse updates load information such as number of patients waiting and expected wait times <br> 3. System reflects these updates in real time |
-| Variations |  |
 | Non - Functional | System must display updated information across all connected devices within 30 seconds |
 | Issues | Does nurse notify patients of when to come in or is this automated? |
 
@@ -41,6 +42,3 @@
 | Actors | Nurse |
 | Assumptions | Nurse can access Mister Ed and is logged in <br> Patient has registered online and answered preliminary questions <br> Nurse has conducted patient's virtual triage |
 | Steps | 1. Nurse determines course of action for patient <br> 2. Nurse notifies patient of the instructions <br> 3. Nurse records instructions to patient's record |
-| Issues |  |
-
-![image](https://github.com/user-attachments/assets/60b6e042-9924-409a-9751-c3d0c27933c8)
