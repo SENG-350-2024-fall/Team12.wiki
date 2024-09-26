@@ -1,7 +1,7 @@
 Mateya: 
 - Patient Actor use cases
 - Intro of system description and edits
-- Patient Description in system description
+- Patient description in system description
 
 Ryan:
 - ER Physician use cases
