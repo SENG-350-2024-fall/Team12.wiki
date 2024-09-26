@@ -49,3 +49,8 @@ Sept. 15, 2024. Doi:10.9778. [Online]. Available: https://www.cmajopen.ca/conten
 | Steps      | 1. Search for Mister ED in the browser <br> 2. Sign Up <br>3. Click "Check Queue Status" button.|
 | Non - Functional (Optional) | The Queue status must be real-time and updated immediately after any change has been made.| 
 | Issues | Will users have the option to leave the queue?|
+
+
+
+![image](https://github.com/user-attachments/assets/22e8be29-3554-4d99-98b5-e712f70a1d3e)
+
