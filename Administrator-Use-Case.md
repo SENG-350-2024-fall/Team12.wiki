@@ -3,7 +3,7 @@
 | Description | System administrators can add/edit/remove content in the system. Content includes users and their account, computers, databases, etc. |
 | Actors     | System Administrators (primary). <br> Mister Ed. |
 | Assumptions | System admin is credentialed. <br> System admin has permissions to modify content. <br> System admin is logged in |
-| Steps      | 1. Navigate to content to be modified in the system <br> 2. Select the found user <br> 3. Configure the content |
+| Steps      | 1. Navigate to content to be modified in the system <br> 2. Select the functionality add/edit/remove <br> 3. Configure the content |
 | Issues |  |
 
 | Use Case   | View_Metrics |
