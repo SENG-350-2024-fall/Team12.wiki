@@ -46,7 +46,7 @@ Sept. 15, 2024. Doi:10.9778. [Online]. Available: https://www.cmajopen.ca/conten
 | Description | Users can check if it is time for them to go to the ER  |
 | Actors     | Patient              |
 | Assumptions | - Users completed the Virtual Triage and entered the waiting queue.|
-| Steps      | 1. Search for Mister ED in the browser <br> 2. Sign Up <br>3. Click "Check Queue Status" button.|
+| Steps      | 1. Search for Mister ED in the browser <br> 2. Sign Up <br>3. Click "Check Queue Status" button. <br>PARALLEL<br> Wait for notification that user is next in queue.|
 | Non - Functional (Optional) | The Queue status must be real-time and updated immediately after any change has been made.| 
 | Issues | Will users have the option to leave the queue?|
 
