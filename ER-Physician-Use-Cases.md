@@ -1,3 +1,7 @@
+
+<img width="503" alt="image" src="https://github.com/user-attachments/assets/a77cd431-5103-4a9c-9911-6cef3da1d190">
+
+
 | Use Case | Physician_Views_Patient_Queue |
 | --- | --- |
 | Description | ER Physician views patient queue |
