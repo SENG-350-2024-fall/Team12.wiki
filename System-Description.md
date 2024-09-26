@@ -10,6 +10,6 @@ The Nurse also has unique usage capabilities of Mister Ed. The Nurse has their o
 
 The administrator is responsible for coordinating and communicating amongst health care providers to ensure patients receive the highest quality of patient care and service. When using the system, they will be responsible for keeping the patient’s health information and visit history, modifying content, monitoring key performance indicators, troubleshooting system issues, and opening or addressing tickets.
 
-
+The ER Physician actor has two primary points of interaction with the Mister ED system. The Physician shall have the ability to view the Patient Queue, where the Patients that have completed Virtual Triage are listed. From here the Physician shall be able to view each Patient’s Triage Info and Health History. The Physician shall also have the ability to create Visit Notes for a Patient’s Visit, as well as Follow Up Instructions that shall be viewable by the Patient.
  
 
