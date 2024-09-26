@@ -43,7 +43,7 @@
 | Actors | Nurse |
 | Assumptions | Nurse can access Mister Ed and is logged in <br> Patient has registered online and answered preliminary questions <br> Nurse has conducted patient's virtual triage |
 | Steps | 1. Nurse determines course of action for patient <br> 2. Nurse notifies patient of the instructions <br> 3. Nurse records instructions to patient's record |
-| Non - Functional |  |
+| Non - Functional | Patient should be able to see instructions after triage|
 | Issues |  |
 
 ![image](https://github.com/user-attachments/assets/60b6e042-9924-409a-9751-c3d0c27933c8)
