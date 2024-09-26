@@ -21,3 +21,11 @@
 | Assumptions | System admin is logged in |
 | Steps      | 1. Find the user to manage <br> 2. Select the user upon finding <br> 3. Configure the user  <br>&emsp;&emsp; 3.1 Address the issue |
 | Variations (Optional) | Users may not have their health card number and can enter this in person if needed. |
+
+| Use Case   | Open_A_Ticket |
+|------------|----------------------|
+| Description | System administrators may open a ticket to document an issue they encountered using the system.  |
+| Actors     | System Administrators (primary). <br> Mister Ed. |
+| Assumptions | System admin is logged in <br> The issue encountered is not currently open |
+| Steps      | 1. Navigate to open a new ticket <br> 2. Write exact steps to recreate the issue, including environment <br> 3. Submit the ticket |
+| Issue | How does someone know that the issue has not been previously reported? |
