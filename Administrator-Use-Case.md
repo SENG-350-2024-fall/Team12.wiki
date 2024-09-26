@@ -45,9 +45,9 @@
 
 | Use Case   | Login |
 |------------|----------------------|
-| Description | The system administrator can securely log in to their Mister Ed account to complete some of their work tasks. |
+| Description | The system administrator can securely log in to their organization provided Mister Ed account to complete some of their work tasks. |
 | Actors     | System Administrators (primary) <br> Mister Ed |
-| Assumptions |  |
+| Assumptions | The system administrator can log in successfully  |
 | Steps      |  |
 | Issue |  |
 
@@ -60,15 +60,15 @@
 | Issue |  |
 
 
-| Use Case   | Invalid_Credentials <b>extends</b> Login |
+| Use Case Extension  | Invalid_Credentials <b>extends</b> Login |
 |------------|----------------------|
-| Description |  |
+| Description | Deals with the assumption that the system administrator logs into the Mister Ed system successfully. |
 | Actors     | System Administrators (primary) <br> Mister Ed |
 | Assumptions | System admin entered incorrect credentials |
 | Steps      |  |
 | Issue |  |
 
-| Use Case   | Authenticate Credentials |
+| Use Case Inclusion | Login, Manage_Content <b>includes</b> Authenticate Credentials |
 |------------|----------------------|
 | Description | When accessing certain content in the system, the administrator is prompted to authenticate their account to prevent improper use. |
 | Actors     | System Administrators (primary) <br> Mister Ed |
