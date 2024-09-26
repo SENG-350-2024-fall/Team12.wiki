@@ -16,15 +16,6 @@
 | Steps      | 1. Navigate to content to be modified in the system <br> 2. Configure the content |
 | Issues | What content can be modified? <br> How are permissions determined? |
 
-| Use Case   | View_Metrics |
-|------------|----------------------|
-| Description | System administrators can display, track, and analyze key performance indicators (KPI) and make data-informed decisions. |
-| Actors     | System Administrators (primary) <br> Mister Ed |
-| Assumptions | System admin is logged in |
-| Steps      | 1. Admin is responsible for monitoring the key performance indicators <br> 2. Admin clicks on Analytics Dashboard <br> 3. Admin views the key performance indicators and metrics <br> 4. IF a KPI is underperforming THEN <br>&emsp;&emsp; 4.1 Admin runs a diagnostic <br>&emsp;&emsp; 4.2 Admin addresses the issue |
-| Variation | <b>4.2</b> The administrator may directly fix the issue, <b>or</b> open a ticket |
-| Issues | How is the analytics displayed? <br> Is the KPI performance due to third-party application, and is there a way to distinguish? <br> How is the issue resolved? <br> How are issues prioritized? |
-
 | Use Case   | Run_System_Diagnostics |
 |------------|----------------------|
 | Description | System administrators routinely runs a system diagnostic as a preventative measure, and recognize errors faults. |
@@ -33,6 +24,15 @@
 | Steps      | 1. Admin runs system diagnoses <br> 2. IF an issue is found THEN <br>&emsp;&emsp; 2.1 Admin addresses the issue |
 | Variation | <b>2.1</b> The administrator may directly fix the issue, <b>or</b> open a ticket |
 | Issue | How often should an administrator run a diagnostic, and can it be automated? <br> Are there guidelines the diagnoses needs to adhere to? |
+
+| Use Case   | View_Metrics |
+|------------|----------------------|
+| Description | System administrators can display, track, and analyze key performance indicators (KPI) and make data-informed decisions. |
+| Actors     | System Administrators (primary) <br> Mister Ed |
+| Assumptions | System admin is logged in |
+| Steps      | 1. Admin is responsible for monitoring the key performance indicators <br> 2. Admin clicks on Analytics Dashboard <br> 3. Admin views the key performance indicators and metrics <br> 4. IF a KPI is underperforming THEN <br>&emsp;&emsp; 4.1 Admin runs a diagnostic <br>&emsp;&emsp; 4.2 Admin addresses the issue |
+| Variation | <b>4.2</b> The administrator may directly fix the issue, <b>or</b> open a ticket |
+| Issues | How is the analytics displayed? <br> Is the KPI performance due to third-party application, and is there a way to distinguish? <br> How is the issue resolved? <br> How are issues prioritized? |
 
 | Use Case   | Open_A_Ticket |
 |------------|----------------------|
