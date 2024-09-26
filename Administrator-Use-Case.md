@@ -3,26 +3,27 @@
 | Use Case   | Manage_Content |
 |------------|----------------------|
 | Description | System administrators can add/edit/remove content in the system. Content includes users and their account, computers, databases, etc. |
-| Actors     | System Administrators (primary). <br> Mister Ed. |
-| Assumptions | System admin is credentialed. <br> System admin has permissions to modify content. <br> System admin is logged in |
+| Actors     | System Administrators (primary) <br> Mister Ed |
+| Assumptions | System admin is credentialed <br> System admin has permissions to modify content <br> System admin is logged in |
 | Steps      | 1. Navigate to content to be modified in the system <br> 2. Select the functionality add/edit/remove <br> 3. Configure the content |
 | Issues |  |
 
 | Use Case   | View_Metrics |
 |------------|----------------------|
 | Description | System administrators can display, track, and analyze key performance indicators (KPI). |
-| Actors     | System Administrators (primary). <br> Mister Ed. |
+| Actors     | System Administrators (primary) <br> Mister Ed |
 | Assumptions | System admin is logged in |
-| Steps      | 1. Click on Analytics Dashboard <br> 2. View the key performance indicators and metrics <br> 3. IF a KPI is underperforming THEN <br>&emsp;&emsp; 3.1 Run a diagnostic the issue <br>&emsp;&emsp; 3.2 Fix the issue |
-| Issues | Is the KPI performance due to third-party applications? |
+| Steps      | 1. Click on Analytics Dashboard <br> 2. View the key performance indicators and metrics <br> 3. IF a KPI is underperforming THEN <br>&emsp;&emsp; 3.1 Run a diagnostic <br>&emsp;&emsp; 3.2 Address the issue |
+| Variation | 3.2 The administrator may directly fix the issue, <b>or<b> open a ticket |
+| Issues | Is the KPI performance due to third-party applications? Is there a way to distinguish? <br> How would the issue be resolved? |
 
 | Use Case   | Run_System_Diagnostics |
 |------------|----------------------|
 | Description | System administrators may run system diagnostics  |
-| Actors     | System Administrators (primary). <br> Mister Ed. |
+| Actors     | System Administrators (primary) <br> Mister Ed |
 | Assumptions | System admin is logged in |
 | Steps      | 1. Find the user to manage <br> 2. Select the user upon finding <br> 3. Configure the user  <br>&emsp;&emsp; 3.1 Address the issue |
-| Variations (Optional) | Users may not have their health card number and can enter this in person if needed. |
+| Issue | What functionalities is the system maintaining? |
 
 | Use Case   | Open_A_Ticket |
 |------------|----------------------|
