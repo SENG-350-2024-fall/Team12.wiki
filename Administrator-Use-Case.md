@@ -36,8 +36,8 @@
 
 | Use Case   | Open_A_Ticket |
 |------------|----------------------|
-| Description | System administrators may open a ticket to document an issue they encountered using the system.  |
-| Actors     | System Administrators (primary). <br> Domain Experts / Software Engineer <br> Mister Ed. |
+| Description | System administrators may open a ticket to document an issue they encountered using the system, and for a Software Engineer to address appropriately. |
+| Actors     | System Administrators (primary). <br> Software Engineer <br> Mister Ed. |
 | Assumptions | System admin is logged in <br> The issue encountered is not currently open |
-| Steps      | 1. Admin navigates to open a new ticket <br> 2. Admin describes the exact steps to recreate the issue, including environment <br> 3. Admin submits the ticket <br> 4. Domain Expert / Software Engineer recreates issue <br> 5. Domain Expert / Software Engineer fixes issue |
+| Steps      | 1. Admin navigates to open a new ticket <br> 2. Admin describes the exact steps to recreate the issue, including environment <br> 3. Admin submits the ticket <br> 4. Software Engineer recreates issue <br> 5. Software Engineer fixes issue |
 | Issue | How does someone know that the issue has not been previously reported? |
