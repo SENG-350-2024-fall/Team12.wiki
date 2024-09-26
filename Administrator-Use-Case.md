@@ -32,7 +32,7 @@
 | Assumptions | System admin is logged in |
 | Steps      | 1. Admin runs system diagnoses <br> 2. IF an issue is found THEN <br>&emsp;&emsp; 2.1 Admin addresses the issue |
 | Variation | <b>3.2</b> The administrator may directly fix the issue, <b>or</b> open a ticket |
-| Issue | Can this process be automated? <br> How often should this be done? <br> Are there guidelines the diagnoses needs to adhere to? |
+| Issue | How often should an administrator run a diagnostic, and can it be automated? <br> Are there guidelines the diagnoses needs to adhere to? |
 
 | Use Case   | Open_A_Ticket |
 |------------|----------------------|
