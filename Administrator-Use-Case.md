@@ -1,5 +1,4 @@
-
-![image](https://github.com/user-attachments/assets/859bc189-3e9a-4ba9-94b1-7db9e15e19f1)
+![image](https://github.com/user-attachments/assets/25d29670-31b0-4394-9485-aff7433f57e7)
 
 | Use Case   | Manage_Content |
 |------------|----------------------|
