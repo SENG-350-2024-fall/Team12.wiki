@@ -22,7 +22,7 @@
 | Actors     | System Administrators (primary) <br> Mister Ed |
 | Assumptions | System admin is logged in |
 | Steps      | 1. Admin runs system diagnoses <br> 2. IF an issue is found THEN <br>&emsp;&emsp; 2.1 Admin addresses the issue |
-| Variation | <b>2.1</b> The administrator may directly fix the issue, <b>or</b> open a ticket |
+| Variation | **2.1** The administrator may directly fix the issue, **or** open a ticket |
 | Issue | How often should an administrator run a diagnostic, and can it be automated? <br> Are there guidelines the diagnoses needs to adhere to? |
 
 | Use Case   | View_Metrics |
@@ -31,7 +31,7 @@
 | Actors     | System Administrators (primary) <br> Mister Ed |
 | Assumptions | System admin is logged in |
 | Steps      | 1. Admin is responsible for monitoring the key performance indicators <br> 2. Admin clicks on Analytics Dashboard <br> 3. Admin views the key performance indicators and metrics <br> 4. IF a KPI is underperforming THEN <br>&emsp;&emsp; 4.1 Admin runs a diagnostic <br>&emsp;&emsp; 4.2 Admin addresses the issue |
-| Variation | <b>4.2</b> The administrator may directly fix the issue, <b>or</b> open a ticket |
+| Variation | **4.2** The administrator may directly fix the issue, **or** open a ticket |
 | Issues | How is the analytics displayed? <br> Is the KPI performance due to third-party application, and is there a way to distinguish? <br> How is the issue resolved? <br> How are issues prioritized? |
 
 | Use Case   | Open_A_Ticket |
@@ -60,7 +60,7 @@
 | Issue |  |
 
 
-| Use Case Extension  | Invalid_Credentials <b>extends</b> Login |
+| Use Case Extension  | Invalid_Credentials **extends** Login |
 |------------|----------------------|
 | Description | Deals with the assumption that the system administrator logs into the Mister Ed system successfully. |
 | Actors     | System Administrators (primary) <br> Mister Ed |
@@ -68,7 +68,7 @@
 | Steps      |  |
 | Issue |  |
 
-| Use Case Inclusion | Login, Manage_Content <b>includes</b> Authenticate Credentials |
+| Use Case Inclusion | Login, Manage_Content **includes** Authenticate Credentials |
 |------------|----------------------|
 | Description | When accessing certain content in the system, the administrator is prompted to authenticate their account to prevent improper use. |
 | Actors     | System Administrators (primary) <br> Mister Ed |
