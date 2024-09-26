@@ -14,7 +14,6 @@
 | Actors | Nurse |
 | Assumptions | Nurse can access Mister Ed and is logged in <br> Patient has registered online and answered preliminary questions <br> Nurse has conducted patient's virtual triage |
 | Steps | 1. Nurse navigates to patient's record in the system <br> 2. Nurse selects "Add note" button" <br> 3. Nurse enters observations <br> 4. Nurse selects "Save note" |
-| Variations |  |
 | Non - Functional | Notes can be added for both virtual and in person triages |
 | Issues | Will there be a format to follow so notes are more standardized? |
 
@@ -34,8 +33,7 @@
 | Actors | Nurse |
 | Assumptions | Nurse can access Mister Ed and is logged in <br> Patient has registered online and answered preliminary questions <br> Nurse conducted virtual triage and determined patient should be triaged in person <br> Patient has arrived at ED |
 | Steps | 1. Nurse finds patient's record in the system <br> 2. Nurse assesses patient <br> 3. Nurse determines severity and notifies patient of next steps <br> 4. Nurse marks triage as complete |
-| Non - Functional |  |
-| Issues |  |
+
 
 | Use Case | Provide_Instructions_To_Patient |
 |--|--|
@@ -43,7 +41,6 @@
 | Actors | Nurse |
 | Assumptions | Nurse can access Mister Ed and is logged in <br> Patient has registered online and answered preliminary questions <br> Nurse has conducted patient's virtual triage |
 | Steps | 1. Nurse determines course of action for patient <br> 2. Nurse notifies patient of the instructions <br> 3. Nurse records instructions to patient's record |
-| Non - Functional | Patient should be able to see instructions after triage|
 | Issues |  |
 
 ![image](https://github.com/user-attachments/assets/60b6e042-9924-409a-9751-c3d0c27933c8)
