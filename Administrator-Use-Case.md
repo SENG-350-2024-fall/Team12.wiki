@@ -5,7 +5,7 @@
 | Description | System administrators can manage a user's information in the system. |
 | Actors     | System Administrators (primary) <br> Mister Ed |
 | Assumptions | System admin is credentialed <br> System admin has permissions to access users <br> <br> System admin has permissions to modify user's content <br> System admin is logged in |
-| Steps      | 1. Admin is informed of user(s) that need to be managed <br> 2. Admin searches for user(s) to be managed in the system <br> 3. Admin modifies user's content <br> 4. Admin notifies people that the task is complete |
+| Steps      | 1. Admin is informed of user(s) that need to be managed <br> 2. Admin searches for user(s) to be managed in the system <br> 3. Admin modifies user's content <br> 4. Admin notifies their team that the task is complete |
 | Issues | How is the admin informed about the necessary modifications, and how do they inform their team that it's completed ? <br> What content can be modified? <br> How are permissions determined? |
 
  Use Case   | Manage_Content |
@@ -37,7 +37,7 @@
 | Use Case   | Open_A_Ticket |
 |------------|----------------------|
 | Description | System administrators may open a ticket to document an issue they encountered using the system.  |
-| Actors     | System Administrators (primary). <br> Mister Ed. |
+| Actors     | System Administrators (primary). <br> Domain Experts / Software Engineer <br> Mister Ed. |
 | Assumptions | System admin is logged in <br> The issue encountered is not currently open |
-| Steps      | 1. Navigate to open a new ticket <br> 2. Write exact steps to recreate the issue, including environment <br> 3. Submit the ticket |
+| Steps      | 1. Admin navigates to open a new ticket <br> 2. Admin describes the exact steps to recreate the issue, including environment <br> 3. Admin submits the ticket <br> 4. Domain Expert / Software Engineer recreates issue <br> 5. Domain Expert / Software Engineer fixes issue |
 | Issue | How does someone know that the issue has not been previously reported? |
