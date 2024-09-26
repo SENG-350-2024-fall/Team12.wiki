@@ -1,3 +1,5 @@
+
+![image](https://github.com/user-attachments/assets/8b397091-cfae-44a5-b4cf-78f581e76d77)
 | Use Case   | Create Account/Login |
 |------------|----------------------|
 | Description | Register with the Mister ED by creating an account and have the ability to access your account with user login details. |
@@ -50,7 +52,4 @@ Sept. 15, 2024. Doi:10.9778. [Online]. Available: https://www.cmajopen.ca/conten
 | Non - Functional (Optional) | The Queue status must be real-time and updated immediately after any change has been made.| 
 | Issues | Will users have the option to leave the queue?|
 
-
-
-![image](https://github.com/user-attachments/assets/22e8be29-3554-4d99-98b5-e712f70a1d3e)
 
