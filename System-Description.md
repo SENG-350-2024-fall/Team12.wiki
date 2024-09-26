@@ -1,4 +1,4 @@
-System Description
+**System Description**
 
 The Mister Ed system will help address overloaded and overcrowded Emergency Departments (EDs). The system will display the availability and load of an ED and assist patients in determining whether they need to visit based on a "virtual triage." If it is determined that a patient needs to visit an ED, they can wait at home until notified about availability.
 The system has four primary actors: Nurse, Patient, System Administrator, and ER Physician, each interacting with the system differently to enhance the efficiency of Emergency Departments.
