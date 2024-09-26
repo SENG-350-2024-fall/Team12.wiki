@@ -1,5 +1,6 @@
 
-<img width="544" alt="image" src="https://github.com/user-attachments/assets/37814452-1ee0-46be-a26d-278c76a84eb8">
+<img width="539" alt="image" src="https://github.com/user-attachments/assets/1e18ce72-c07d-46aa-8936-231b520b36f6">
+
 
 | Use Case | Physician_Views_Patient_Queue |
 | --- | --- |
