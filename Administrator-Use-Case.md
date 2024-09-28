@@ -6,6 +6,7 @@
 | Actors     | System Administrators (primary) <br> Mister Ed |
 | Assumptions | System admin is credentialed <br> System admin has permissions to access users <br> <br> System admin has permissions to modify user's content <br> System admin is logged in |
 | Steps      | 1. Admin is informed of user(s) that need to be managed <br> 2. Admin searches for user(s) to be managed in the system <br> 3. Admin modifies user's content <br> 4. Admin notifies their team that the task is complete |
+| Non-Functional | **Usability:** |
 | Issues | How is the admin informed about the necessary modifications, and how do they inform their team that it's completed ? <br> What content can be modified? <br> How are permissions determined? |
 
  Use Case   | Manage_Content |
@@ -14,6 +15,7 @@
 | Actors     | System Administrators (primary) <br> Mister Ed |
 | Assumptions | System admin is credentialed <br> System admin has permissions to modify content <br> System admin is logged in |
 | Steps      | 1. Navigate to content to be modified in the system <br> 2. Configure the content |
+| Non-Functional | **Security:** |
 | Issues | What content can be modified? <br> How are permissions determined? |
 
 | Use Case   | Run_System_Diagnostics |
@@ -45,32 +47,34 @@
 
 | Use Case   | Login |
 |------------|----------------------|
-| Description | The system administrator can securely log in to their organization provided Mister Ed account to complete some of their work tasks. |
+| Description | The system administrator can securely log in to their Mister Ed account to complete some of their work tasks. |
 | Actors     | System Administrators (primary) <br> Mister Ed |
 | Assumptions | The system administrator can log in successfully  |
-| Steps      |  |
-| Issue |  |
+| Steps      | 1. The admin selects the login button <br> 2. The admin passes their credentials <br> 3. The system processes their credentials <br> 4. On successful attempt, the admin is logged into their account |
+| Non-Functional | **Security:** The user should not log in with incorrect credentials <br> **Security:** Sensitive data is encrypted <br> **Usability:** There is feedback to inform users that they logged in successfully <br> **Reliability:** |
+| Issue | Do admins create their own account, or is it provided for them? <br> Will there be an admin facing login page with additional measures? |
 
 | Use Case   | Logout |
 |------------|----------------------|
 | Description | The system administrator can log out of their Mister Ed account after finishing their work. |
 | Actors     | System Administrators (primary) <br> Mister Ed |
-| Assumptions |  |
-| Steps      |  |
+| Assumptions | User is logged in |
+| Steps      | 1. The user clicks the logout button <br> 2. The user is prompted to confirm that they want to log out <br> 3. The user logs out  |
 | Issue |  |
 
-| Use Case  | Authenticate Credentials |
+| Use Case  | Multi-Factor Authentication |
 |------------|----------------------|
 | Description | When accessing certain content in the system, the administrator is prompted to authenticate their account to prevent improper use. |
 | Actors     | System Administrators (primary) <br> Mister Ed |
 | Assumptions | Admin has the necessary tools to authenticate their account |
-| Steps      |  |
-| Issue |  |
+| Steps      | 1. Admin is accessing certain content in the system <br> 2. Admin is prompted to complete the remaining steps of the multi-factor authentication, the first being logged in |
+| Variations | **#1** The admin is logging into their account, **or** they are managing a user, **or** they are modifying system settings |
+| Issue | What types of multi-factor authentication is being used? |
 
 | Use Case Extension  | Invalid_Credentials **extends** Login |
 |------------|----------------------|
 | Description | Deals with the assumption that the system administrator logs into the Mister Ed system successfully. |
 | Actors     | System Administrators (primary) <br> Mister Ed |
 | Assumptions | System admin entered incorrect credentials |
-| Steps      |  |
-| Issue |  |
+| Steps      | 3.1 **IF** the user inputs incorrect credentials **THEN** the user cannot log into the account |
+| Issue | How many tries does the user get? <br> Are they told which of the fields are incorrect (passkey, or username, etc.)? <br> In the case that the user doesn't remember one or all of the fields, how is that resolved? |
