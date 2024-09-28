@@ -6,7 +6,7 @@
 | Actors     | System Administrators (primary) <br> Mister Ed |
 | Assumptions | System admin is credentialed <br> System admin has permissions to access users <br> <br> System admin has permissions to modify user's content <br> System admin is logged in |
 | Steps      | 1. Admin is informed of user(s) that need to be managed <br> 2. Admin searches for user(s) to be managed in the system <br> 3. Admin modifies user's content <br> 4. Admin notifies their team that the task is complete |
-| Non-Functional | **Usability:** |
+| Non-Functional | **Security:** Must comply with PIPEDA and PIPA, or province equivalent act <br> **Reliability:** System regularly performs data backup of sensitive user information |
 | Issues | How is the admin informed about the necessary modifications, and how do they inform their team that it's completed ? <br> What content can be modified? <br> How are permissions determined? |
 
  Use Case   | Manage_Content |
@@ -15,7 +15,7 @@
 | Actors     | System Administrators (primary) <br> Mister Ed |
 | Assumptions | System admin is credentialed <br> System admin has permissions to modify content <br> System admin is logged in |
 | Steps      | 1. Navigate to content to be modified in the system <br> 2. Configure the content |
-| Non-Functional | **Security:** |
+| Non-Functional | **Security:** Must comply with PIPEDA and PIPA, or province equivalent act |
 | Issues | What content can be modified? <br> How are permissions determined? |
 
 | Use Case   | Run_System_Diagnostics |
@@ -60,7 +60,7 @@
 | Actors     | System Administrators (primary) <br> Mister Ed |
 | Assumptions | User is logged in |
 | Steps      | 1. The user clicks the logout button <br> 2. The user is prompted to confirm that they want to log out <br> 3. The user logs out  |
-| Issue |  |
+| Issue | Is the information from a session stored in a cookie? Should it be? |
 
 | Use Case  | Multi-Factor Authentication |
 |------------|----------------------|
