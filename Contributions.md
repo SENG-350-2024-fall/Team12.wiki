@@ -11,3 +11,7 @@ Ryan:
 Nahir: 
 - Nurse use cases
 - Nurse section of System Description
+
+Josephine:
+- Administrator use cases
+- Administrator section of System Description
