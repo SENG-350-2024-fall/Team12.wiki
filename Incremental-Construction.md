@@ -4,6 +4,7 @@ CONSTRUCTION GOALS:
  - Login page 
  - User Database
  - Home Page
+ - Check Er Capacities
 
  SPRINT TWO
  - Virtual Triage
