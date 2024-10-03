@@ -13,6 +13,25 @@ The Administrator uses Mister Ed to coordinate and communicate with healthcare p
 
 The ER Physician actor has access to their own version of Mister Ed, where they interact with the system in two primary ways. Physicians can view the Patient Queue, which lists patients who have completed virtual triage. From here, they can review each patient’s triage information and health history. Physicians can also create Visit Notes for a patient's visit and provide Follow-Up Instructions, which will be viewable by the patient.
 
+# Contributions
+Mateya: 
+- Patient Actor use cases
+- Intro of system description and edits
+- Patient description in system description
+
+Ryan:
+- ER Physician use cases
+- Created Use Case template in markdown for use by group members
+- Wrote ER Physician section of System Description
+
+Nahir: 
+- Nurse use cases
+- Nurse section of System Description
+
+Josephine:
+- Administrator use cases
+- Administrator section of System Description
+
 # ER Physician Use Case
 
 
