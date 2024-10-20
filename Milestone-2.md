@@ -38,8 +38,6 @@ Description:
 This sequence diagram generalizes the process an admin takes to search for a particular user. Once a query is successfully made to the database of users, the admin is able to modify the account content, only if permitted. Changes are updated to the database, and the session is closed.
 
 ## Sequence Diagram 3: Patient goes to the ER
-![image](https://github.com/user-attachments/assets/73224458-e933-4327-ad85-5b9afd8190cb)
-
 ![image](https://github.com/user-attachments/assets/91c81d5c-d079-438f-b20a-316a848544e2)
 
 Description:
@@ -48,10 +46,8 @@ This sequence diagram is from the patient actor's perspective and depicts the se
 ## Sequence Diagram 4 : Patient completes the triage and does not go to ER
 ![image](https://github.com/user-attachments/assets/5911ffa8-4155-470a-8f55-159723d224cb)
 
-
 Description:
 This sequence diagram is also from the perspective of a patient actor using MisterED. However, the patient is not required to go to the ER because, after a nurse evaluates the triage form, the nurse decides it is not necessary for a patient to come to the ER and provides alternative solutions. The sequence starts with a patient logging into MisterED and then completing the triage. The nurse evaluates the triage and then provides alternative solutions. The patient then has an opportunity to read these solutions and log out. This diagram shows the sequence of events that occur when a patient does not need to go to the ER.
-
 
 # Class Diagram
 ![ClassDiagram](https://github.com/user-attachments/assets/5f716a1b-6124-43ba-bffe-8de954f392fb)
@@ -84,6 +80,10 @@ There are 4 processes being illustrated in the diagram:
 4. Physician views next PTI form from the PERQ to prepare for treating patient, created Patient Visit Notes after treating Patient
 
 # Activity Model
+![image](https://github.com/user-attachments/assets/13fbe2ec-ea64-4212-833b-8f7c968dbb63)
+
+Description:
+This activity diagram depicts the use and flow of MisterEDC interacting with different actors. Each actor has their own swim lane, showing how different actions switch between different lanes. Initially, a patient logs into MisterED and checks the capacities of nearby ERs. Then the patient completes a triage for the associated ER. An event then transitions to the nurse lane, where the nurse evaluates the triage. Two options are now available. Either the nurse will add the patient to the ER queue or provide the patient with alternative solutions. The flow transitions back to the patient lane, where the patient can either go to the ER or view the solutions, and the flow ends. If the patient is coming to the ER, they would have been added to the queue by the nurse. The next lane is the physician's lane. The physician pops the next patient off the queue and treats them. This can also include adding notes to the patient's MisterED account. Finally, the flow enters the admin lane, where the admin can ensure there are no support tickets or other issues, and they make sure the ER is running smoothly.
 
 
 # State Models
@@ -120,6 +120,15 @@ State Model 4: Content / Account Configuration <br>
 
 Description:
 The content / account state diagram shows the four states of a modifiable content that the admin or general user can configure. It is first opened for modification, previewed, confirmed, and then saved. Between the preview and confirmed states, it can go back to being modified.
+
+# State Model 5:
+![image](https://github.com/user-attachments/assets/ef1233ab-1f43-49ae-92e5-ca14571c042b)
+
+Description:
+This state machine diagram depicts the different states a triage goes through when a patient uses MisterED.
+The first state is the incomplete state of the triage. This state occurs when a patient logs in but hasn't selected an ER or filled out a form before. The state of the triage form transitions to complete after the patient finishes filling it out. The complete state can transition back to incomplete if there is an error with the form or if, for some reason, the form fails to submit.
+The next state of the triage is pending. The pending state occurs when a nurse is reviewing the triage forms. Because many patients are completing forms, there is a queue, and the forms are not evaluated immediately.
+The pending state transitions to the result state once the nurse has determined the result. Once the results are final, the triage is finished, and it can exit the state machine. Alternatively, the patient can log out or fill out another form, transitioning back to the incomplete state of the triage.
 
 # Data Flow Diagrams
 ![Data Flow Diagram](https://github.com/user-attachments/assets/ecaff028-1e18-4e74-929e-01d781ea64bb)
