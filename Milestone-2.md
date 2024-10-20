@@ -79,7 +79,23 @@ This State Model illustrates the transition of states for a PTI form in the ER Q
 4. Once the Dr dequeues our PTI form, it is in the Retrieved state and is viewable by the Dr.
 5. After the Dr is done viewing the PTI form and treating the Patient, the Dr submits the form to the Health History DB for record keeping.
 
+State Model 3: Admin Ticket / Issue
+![AdminTicketStateDiagram](https://github.com/user-attachments/assets/60bf591c-1291-4b43-a580-3a9892943b5b)
+
+Description:
+The ticket / issue state diagram shows the 6 states of a ticket / issue. It is first opened and goes through the process of being in progress, pending, confirming, resolving before either being closed or re-opened (in-progress). It also has the option of being opened and immediately closed in the case it’s not a valid ticket / issue.
+
+State Model 4: Content / Account Configuration
+![AdminContentStateDiagram](https://github.com/user-attachments/assets/b54c8085-f620-4cc8-91a2-e5b95c2c65e7)
+
+Description:
+The content / account state diagram shows the four states of a modifiable content that the admin or general user can configure. It is first opened for modification, previewed, confirmed, and then saved. Between the preview and confirmed states, it can go back to being modified.
+
 # Data Flow Diagrams
+![Data Flow Diagram](https://github.com/user-attachments/assets/ecaff028-1e18-4e74-929e-01d781ea64bb)
+
+Description:
+The data flow diagram illustrates how the data of the patient, nurse, and doctor interact with the Mister Ed system in tandem. Specifically, it follows the flow of data from the point of view of a patient who needs to go to the emergency department. This way, the entirety of the data flow of a patient is demonstrated.
 
 # Entity Relationship Diagram
 
