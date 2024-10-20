@@ -92,7 +92,7 @@ Description:
 The ticket / issue state diagram shows the 6 states of a ticket / issue. It is first opened and goes through the process of being in progress, pending, confirming, resolving before either being closed or re-opened (in-progress). It also has the option of being opened and immediately closed in the case it’s not a valid ticket / issue.
 
 State Model 4: Content / Account Configuration
-![AdminContentStateDiagram](https://github.com/user-attachments/assets/b54c8085-f620-4cc8-91a2-e5b95c2c65e7)
+![AdminContentStateDiagram (1)](https://github.com/user-attachments/assets/823e62ad-64e9-40c6-b22e-d6c6bcaafccf)
 
 Description:
 The content / account state diagram shows the four states of a modifiable content that the admin or general user can configure. It is first opened for modification, previewed, confirmed, and then saved. Between the preview and confirmed states, it can go back to being modified.
