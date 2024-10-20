@@ -14,8 +14,7 @@ Ryan:
 
 # Collaboration Diagram
 
-CollaborationDiagramSeng350.drawio-2
-
+[CollaborationDiagramSeng350.drawio-2.pdf](https://github.com/user-attachments/files/17452086/CollaborationDiagramSeng350.drawio-2.pdf)
 
 # Activity Model
 
