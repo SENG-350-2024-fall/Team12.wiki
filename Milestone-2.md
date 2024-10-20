@@ -24,6 +24,12 @@ Sequence Diagram 1: Physician Treats Patient
 Description:
 Once Patient's are at the front of the Patient ER Queue, the Physician can access and view that Patient's Triage Info Form, as well as view that Patient's Health History. Once treatment of the Patient has finished, the Physician will use the system to create Patient Visit Notes to record the treatment given during the visit.
 
+Sequence Diagram 2: Admin Configures an Account / Content
+![SENG350_Admin_SequenceDiagram](https://github.com/user-attachments/assets/77c97423-3d85-4378-82b2-54a363619593)
+
+Description:
+This sequence diagram generalizes the process an admin takes to search for a particular user. Once a query is successfully made to the database of users, the admin is able to modify the account content, only if permitted. Changes are updated to the database, and the session is closed.
+
 # Class Diagram
 ![ClassDiagram](https://github.com/user-attachments/assets/5f716a1b-6124-43ba-bffe-8de954f392fb)
 
