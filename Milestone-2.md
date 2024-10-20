@@ -8,6 +8,15 @@ Ryan:
 - Created Incremental Construction Goals
 - Implemented ER Capacity Database
 
+Josephine:
+- Class Diagram
+- Data Flow Diagram
+- Admin Sequence Diagram
+- 2 Admin State Diagram
+- Deployment Diagram
+- Navigation Bar
+- Emergency Department Table
+
 # Sequence Diagrams
 Sequence Diagram 1: Physician Treats Patient
 ![image](https://github.com/user-attachments/assets/1702c524-b3ad-4695-8580-d2df277b495d)
@@ -15,6 +24,8 @@ Description:
 Once Patient's are at the front of the Patient ER Queue, the Physician can access and view that Patient's Triage Info Form, as well as view that Patient's Health History. Once treatment of the Patient has finished, the Physician will use the system to create Patient Visit Notes to record the treatment given during the visit.
 
 # Class Diagram
+![ClassDiagram](https://github.com/user-attachments/assets/5f716a1b-6124-43ba-bffe-8de954f392fb)
+This class diagram represents a system to manage virtual triages, emergency department occupancy, and patient information. It includes four roles: patients, nurses, doctors, and administrators. The central component, Mister Ed, handles user accounts and their interactions with the applications functions, such as queuing or checking the queue of the virtual triage or an emergency department, conducting a virtual triage, and accessing patient notes.
 
 # Collaboration Diagram
 
