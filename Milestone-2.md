@@ -1,5 +1,13 @@
 # Contribution Summary
 
+Ryan:
+- Collaboration Diagram
+- Sequence Diagram
+- 2 State Machine Diagrams
+- Component Diagram
+- Created Incremental Construction Goals
+- Implemented ER Capacity Database
+
 # Sequence Diagrams
 
 # Class Diagram
