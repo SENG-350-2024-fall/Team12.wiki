@@ -18,13 +18,13 @@ Josephine:
 - Emergency Department Table
 
 # Sequence Diagrams
-Sequence Diagram 1: Physician Treats Patient
+##Sequence Diagram 1: Physician Treats Patient
 ![image](https://github.com/user-attachments/assets/1702c524-b3ad-4695-8580-d2df277b495d)
 
 Description:
 Once Patient's are at the front of the Patient ER Queue, the Physician can access and view that Patient's Triage Info Form, as well as view that Patient's Health History. Once treatment of the Patient has finished, the Physician will use the system to create Patient Visit Notes to record the treatment given during the visit.
 
-Sequence Diagram 2: Admin Configures an Account / Content
+##Sequence Diagram 2: Admin Configures an Account / Content
 ![SENG350_Admin_SequenceDiagram](https://github.com/user-attachments/assets/77c97423-3d85-4378-82b2-54a363619593)
 
 Description:
