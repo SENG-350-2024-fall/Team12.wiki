@@ -14,8 +14,7 @@ Ryan:
 
 # Collaboration Diagram
 
-<img width="663" alt="image" src="https://github.com/user-attachments/assets/c117531d-e544-42ca-9cb3-40586524012e">
-
+CollaborationDiagramSeng350.drawio-2
 
 
 # Activity Model
