@@ -16,6 +16,26 @@ Ryan:
 
 ![image](https://github.com/user-attachments/assets/a6e8e692-608a-4b9a-bc91-4a4095a0a0b8)
 
+Description:
+The Collaboration Diagram shows how 3 of our primary actors will interact with 4 of the main objects and data structures in our Mister ED System. The three actors are:
+1. Patient
+2. Nurse
+3. Physician/Dr
+
+The 2 main objects are:
+1. Patient Triage Info Form (PTI)
+2. Patient Visit Notes
+
+The 2 main data structures are:
+1. Patient Triage Info Form Queue (PTIQ)
+2. Patient ER Queue (PERQ)
+
+There are 4 processes being illustrated in the diagram:
+1. Patient Submits PTI and the PTI is enqueued to the PTI Queue
+2. Nurse Attempts to view next in line PTI form from the PTI Queue, may enqueue to PERQ if Nurse deems that Patient needs emergency care
+3. Patient Views ER Wait Time once admitted to the PERQ
+4. Physician views next PTI form from the PERQ to prepare for treating patient, created Patient Visit Notes after treating Patient
+
 # Activity Model
 
 # State Models
