@@ -20,11 +20,14 @@ Josephine:
 # Sequence Diagrams
 Sequence Diagram 1: Physician Treats Patient
 ![image](https://github.com/user-attachments/assets/1702c524-b3ad-4695-8580-d2df277b495d)
+
 Description:
 Once Patient's are at the front of the Patient ER Queue, the Physician can access and view that Patient's Triage Info Form, as well as view that Patient's Health History. Once treatment of the Patient has finished, the Physician will use the system to create Patient Visit Notes to record the treatment given during the visit.
 
 # Class Diagram
 ![ClassDiagram](https://github.com/user-attachments/assets/5f716a1b-6124-43ba-bffe-8de954f392fb)
+
+Description:
 This class diagram represents a system to manage virtual triages, emergency department occupancy, and patient information. It includes four roles: patients, nurses, doctors, and administrators. The central component, Mister Ed, handles user accounts and their interactions with the applications functions, such as queuing or checking the queue of the virtual triage or an emergency department, conducting a virtual triage, and accessing patient notes.
 
 # Collaboration Diagram
@@ -57,6 +60,7 @@ There are 4 processes being illustrated in the diagram:
 
 State Model 1: Patient Visit Notes
 ![image](https://github.com/user-attachments/assets/b9daa2de-00a6-46ea-bf14-83e9c2e85ea4)
+
 Description:
 This State Model illustrates the different states that a Patient Visit Note object will go through in our Mister ED System.
 1. Initially the PVN is created and is Incomplete.
@@ -66,6 +70,7 @@ This State Model illustrates the different states that a Patient Visit Note obje
 
 State Model 2: Patient Triage Info Form in PTI Queue
 ![image](https://github.com/user-attachments/assets/17172921-d314-4e99-a6a9-afc19105a057)
+
 Description:
 This State Model illustrates the transition of states for a PTI form in the ER Queue.
 1. The PTI is in the Enqueueing state when the system is adding the PTI to the ER Queue, based on time of submission and priority.
@@ -81,6 +86,7 @@ This State Model illustrates the transition of states for a PTI form in the ER Q
 # Component Diagram
 
 ![image](https://github.com/user-attachments/assets/3dc52e3b-a8d1-4124-9af5-6b2eccb6ec6d)
+
 Description:
 Our Mister ED System will have seven main Components that will interact to form the system. Many of the Components have subcomponents. 
 
