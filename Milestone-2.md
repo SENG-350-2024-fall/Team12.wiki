@@ -44,6 +44,25 @@ There are 4 processes being illustrated in the diagram:
 
 # State Models
 
+State Model 1: Patient Visit Notes
+![image](https://github.com/user-attachments/assets/b9daa2de-00a6-46ea-bf14-83e9c2e85ea4)
+Description:
+This State Model illustrates the different states that a Patient Visit Note object will go through in our Mister ED System.
+1. Initially the PVN is created and is Incomplete.
+2. Once the Dr has filled in form with necessary information, the PVN will be considered Complete.
+3. After the Dr submits the PVN, the PVN will undergo a Validation Check. If the form is lacking information in certain fields or missing details it will be returned to the Complete state for re-writing.
+4. If the PVN passes the Validation Check, it will be submitted to the Patient Health History Database.
+
+State Model 2: Patient Triage Info Form in PTI Queue
+![image](https://github.com/user-attachments/assets/17172921-d314-4e99-a6a9-afc19105a057)
+Description:
+This State Model illustrates the transition of states for a PTI form in the ER Queue.
+1. The PTI is in the Enqueueing state when the system is adding the PTI to the ER Queue, based on time of submission and priority.
+2. the PTI is In Queue after it has been successfully added.
+3. After all the PTI's in front our our form has been dequeued, our PTI is the in Next state.
+4. Once the Dr dequeues our PTI form, it is in the Retrieved state and is viewable by the Dr.
+5. After the Dr is done viewing the PTI form and treating the Patient, the Dr submits the form to the Health History DB for record keeping.
+
 # Data Flow Diagrams
 
 # Entity Relationship Diagram
