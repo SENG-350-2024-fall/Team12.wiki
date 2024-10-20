@@ -1,8 +1,9 @@
 CONSTRUCTION GOALS:
 
  SPRINT ONE
- - Login page 
- - User Database
+ - Login page: 
+ --Create login page with HTML and CSS, use Python Flask to implement verification of account credentials in User Database for login.
+ - User Database:
  - Home Page
  - Check Er Capacities
 
