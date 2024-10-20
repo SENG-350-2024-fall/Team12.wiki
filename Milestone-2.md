@@ -17,6 +17,13 @@ Josephine:
 - Navigation Bar
 - Emergency Department Table
 
+Mateya:
+- 2 sequence diagram
+- State machine diagram
+- Activity diagram
+- Component diagram
+- login, register, and home page plus user database
+
 # Sequence Diagrams
 ## Sequence Diagram 1: Physician Treats Patient
 ![image](https://github.com/user-attachments/assets/1702c524-b3ad-4695-8580-d2df277b495d)
