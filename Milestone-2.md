@@ -73,7 +73,7 @@ This State Model illustrates the transition of states for a PTI form in the ER Q
 Description:
 Our Mister ED System will have seven main Components that will interact to form the system. Many of the Components have subcomponents. 
 
-1. UI: Here we will have our Login/Register Component which will work together with the Account Credentials subcomponent of the UserDatabase to create verify valid logins and will be used to create a User Session. This user session interacts with the 4 other subcomponents within UI to provide our main functionality to Patient Users.
+UI: Here we will have our Login/Register Component which will work together with the Account Credentials subcomponent of the UserDatabase to create verify valid logins and will be used to create a User Session. This user session interacts with the 4 other subcomponents within UI to provide our main functionality to Patient Users.
 
 The Triage component relies on a valid User Session and is relied upon by the Triage Queue component.
 
