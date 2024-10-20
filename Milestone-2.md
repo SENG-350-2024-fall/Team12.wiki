@@ -37,6 +37,22 @@ Once Patient's are at the front of the Patient ER Queue, the Physician can acces
 Description:
 This sequence diagram generalizes the process an admin takes to search for a particular user. Once a query is successfully made to the database of users, the admin is able to modify the account content, only if permitted. Changes are updated to the database, and the session is closed.
 
+## Sequence Diagram 3: Patient goes to the ER
+![image](https://github.com/user-attachments/assets/73224458-e933-4327-ad85-5b9afd8190cb)
+
+![image](https://github.com/user-attachments/assets/91c81d5c-d079-438f-b20a-316a848544e2)
+
+Description:
+This sequence diagram is from the patient actor's perspective and depicts the sequence flow of a patient who needs to go to the ER. First, a patient logs in and completes the triage form, which can be accessed through the MisterED program. The nurse then interacts with MisterED by viewing the submitted triage forms. The nurse adds the patient to the queue, where the patient waits until a physician is ready to treat them. The physician then accesses the patient and removes them from the queue. The physician can also provide notes for the patient in their associated MisterED account. Finally, the patient can view the notes and log out.
+
+## Sequence Diagram 4 : Patient completes the triage and does not go to ER
+![image](https://github.com/user-attachments/assets/5911ffa8-4155-470a-8f55-159723d224cb)
+
+
+Description:
+This sequence diagram is also from the perspective of a patient actor using MisterED. However, the patient is not required to go to the ER because, after a nurse evaluates the triage form, the nurse decides it is not necessary for a patient to come to the ER and provides alternative solutions. The sequence starts with a patient logging into MisterED and then completing the triage. The nurse evaluates the triage and then provides alternative solutions. The patient then has an opportunity to read these solutions and log out. This diagram shows the sequence of events that occur when a patient does not need to go to the ER.
+
+
 # Class Diagram
 ![ClassDiagram](https://github.com/user-attachments/assets/5f716a1b-6124-43ba-bffe-8de954f392fb)
 
@@ -68,6 +84,7 @@ There are 4 processes being illustrated in the diagram:
 4. Physician views next PTI form from the PERQ to prepare for treating patient, created Patient Visit Notes after treating Patient
 
 # Activity Model
+
 
 # State Models
 
