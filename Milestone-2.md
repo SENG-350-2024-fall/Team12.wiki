@@ -91,7 +91,7 @@ State Model 3: Admin Ticket / Issue
 Description:
 The ticket / issue state diagram shows the 6 states of a ticket / issue. It is first opened and goes through the process of being in progress, pending, confirming, resolving before either being closed or re-opened (in-progress). It also has the option of being opened and immediately closed in the case it’s not a valid ticket / issue.
 
-State Model 4: Content / Account Configuration
+State Model 4: Content / Account Configuration <br>
 ![AdminContentStateDiagram (1)](https://github.com/user-attachments/assets/823e62ad-64e9-40c6-b22e-d6c6bcaafccf)
 
 Description:
