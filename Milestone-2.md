@@ -69,4 +69,19 @@ This State Model illustrates the transition of states for a PTI form in the ER Q
 
 # Component Diagram
 
+![image](https://github.com/user-attachments/assets/3dc52e3b-a8d1-4124-9af5-6b2eccb6ec6d)
+Description:
+Our Mister ED System will have seven main Components that will interact to form the system. Many of the Components have subcomponents. 
+
+1. UI: Here we will have our Login/Register Component which will work together with the Account Credentials subcomponent of the UserDatabase to create verify valid logins and will be used to create a User Session. This user session interacts with the 4 other subcomponents within UI to provide our main functionality to Patient Users.
+
+The Triage component relies on a valid User Session and is relied upon by the Triage Queue component.
+
+The Nurse Evaluation component relies on the NextTriage interface supplied by the Triage Queue component, and the ER Admissions subcomponent within ER Queue is accessed and used by the ER Queue component. 
+
+The ER Queue component is vital as it allows for the functionality of the Notifications, View ER Capacities, and View Queue subcomponents within UI.
+
+the ER component also accesses the ER Queue and provides the Visit Notes interface that provides functionality to the Notes subcomponent of the UI.
+
+
 # Deployment Diagram
