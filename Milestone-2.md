@@ -1,19 +1,19 @@
 # Contribution Summary
 
-#Sequence Diagrams
+# Sequence Diagrams
 
-#Class Diagram
+# Class Diagram
 
-#Collaboration Diagram
+# Collaboration Diagram
 
-#Activity Model
+# Activity Model
 
-#State Models
+# State Models
 
-#Data Flow Diagrams
+# Data Flow Diagrams
 
-#Entity Relationship Diagram
+# Entity Relationship Diagram
 
-#Component Diagram
+# Component Diagram
 
-#Deployment Diagram
+# Deployment Diagram
