@@ -24,6 +24,13 @@ Mateya:
 - Component diagram
 - login, register, and home page plus user database
 
+Nahir:
+- Sequence Diagram
+- State Machine Diagram
+- Entity Relationship Diagram
+- Check if ED is at capacity
+- Update current load of EDs
+
 # Sequence Diagrams
 ## Sequence Diagram 1: Physician Treats Patient
 ![image](https://github.com/user-attachments/assets/1702c524-b3ad-4695-8580-d2df277b495d)
