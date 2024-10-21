@@ -149,6 +149,10 @@ Description:
 The data flow diagram illustrates how the data of the patient, nurse, and doctor interact with the Mister Ed system in tandem. Specifically, it follows the flow of data from the point of view of a patient who needs to go to the emergency department. This way, the entirety of the data flow of a patient is demonstrated.
 
 # Entity Relationship Diagram
+![image](https://github.com/user-attachments/assets/8ff7dec7-8012-47e5-b74d-ef7b53001c54)
+
+Description: 
+This Entity Relationship Diagram represents the structure of the MisterED system, showing the relationships between different entities. The Patient entity stores patients' personal details, medical history and a unique PatientID. Each ED stores information about its current load and has an associated Queue. Patients can enter the Queue of a certain ED, which tracks their position. Nurses work at these EDs, conducting the Triage for Patients and providing a recommendation, with this data linked to the PatientID and stored under a unique TriageID. Physicians of the ED access the Triage information to provide treatment. SupportTickets are linked to both a Patient, who opened the support ticket, and an Administrator, who handles the support ticket and updates its status.
 
 # Component Diagram
 
