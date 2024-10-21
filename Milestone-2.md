@@ -49,6 +49,12 @@ This sequence diagram is from the patient actor's perspective and depicts the se
 Description:
 This sequence diagram is also from the perspective of a patient actor using MisterED. However, the patient is not required to go to the ER because, after a nurse evaluates the triage form, the nurse decides it is not necessary for a patient to come to the ER and provides alternative solutions. The sequence starts with a patient logging into MisterED and then completing the triage. The nurse evaluates the triage and then provides alternative solutions. The patient then has an opportunity to read these solutions and log out. This diagram shows the sequence of events that occur when a patient does not need to go to the ER.
 
+## Sequence Diagram 5 : Nurse assesses Patient
+![image](https://github.com/user-attachments/assets/f052b69d-d685-471c-946d-a6b48c38d2e7)
+
+Description:
+This sequence diagram shows the process of a Nurse interacting with the MisterED system to manage and assess patients in the virtual triage queue. The Nurse first logs into the system and views the patient queue, which is retrieved from the Queue database. After selecting a patient, the system retrieves the patient's triage information and the Nurse provides a recommendation. The system then updates the patient's status and the queue.
+
 # Class Diagram
 ![ClassDiagram](https://github.com/user-attachments/assets/5f716a1b-6124-43ba-bffe-8de954f392fb)
 
