@@ -136,6 +136,12 @@ The first state is the incomplete state of the triage. This state occurs when a 
 The next state of the triage is pending. The pending state occurs when a nurse is reviewing the triage forms. Because many patients are completing forms, there is a queue, and the forms are not evaluated immediately.
 The pending state transitions to the result state once the nurse has determined the result. Once the results are final, the triage is finished, and it can exit the state machine. Alternatively, the patient can log out or fill out another form, transitioning back to the incomplete state of the triage.
 
+## State Model 6: Queue Entry
+![image](https://github.com/user-attachments/assets/0290260a-e82b-4a35-a368-359b91016557)
+
+Description:
+This state machine shows the states of a Patient's status in the MisterED queue. The process begins with the Nurse adding a Patient to the queue, transitioning into the NewEntry state. The Patient is then assigned a position in the queue and moves into the InQueue state, where their position is updated until they reach the top of the queue and are Notified. When the patient arrives at the ER, the status becomes Complete. If the Patient fails to arrive, the status changes to Cancelled.
+
 # Data Flow Diagrams
 ![Data Flow Diagram](https://github.com/user-attachments/assets/ecaff028-1e18-4e74-929e-01d781ea64bb)
 
