@@ -88,7 +88,7 @@ This activity diagram depicts the use and flow of MisterED interacting with diff
 
 # State Models
 
-State Model 1: Patient Visit Notes
+## State Model 1: Patient Visit Notes
 ![image](https://github.com/user-attachments/assets/b9daa2de-00a6-46ea-bf14-83e9c2e85ea4)
 
 Description:
@@ -98,7 +98,7 @@ This State Model illustrates the different states that a Patient Visit Note obje
 3. After the Dr submits the PVN, the PVN will undergo a Validation Check. If the form is lacking information in certain fields or missing details it will be returned to the Complete state for re-writing.
 4. If the PVN passes the Validation Check, it will be submitted to the Patient Health History Database.
 
-State Model 2: Patient Triage Info Form in PTI Queue
+## State Model 2: Patient Triage Info Form in PTI Queue
 ![image](https://github.com/user-attachments/assets/17172921-d314-4e99-a6a9-afc19105a057)
 
 Description:
@@ -109,19 +109,19 @@ This State Model illustrates the transition of states for a PTI form in the ER Q
 4. Once the Dr dequeues our PTI form, it is in the Retrieved state and is viewable by the Dr.
 5. After the Dr is done viewing the PTI form and treating the Patient, the Dr submits the form to the Health History DB for record keeping.
 
-State Model 3: Admin Ticket / Issue
+## State Model 3: Admin Ticket / Issue
 ![AdminTicketStateDiagram](https://github.com/user-attachments/assets/60bf591c-1291-4b43-a580-3a9892943b5b)
 
 Description:
 The ticket / issue state diagram shows the 6 states of a ticket / issue. It is first opened and goes through the process of being in progress, pending, confirming, resolving before either being closed or re-opened (in-progress). It also has the option of being opened and immediately closed in the case it’s not a valid ticket / issue.
 
-State Model 4: Content / Account Configuration <br>
+## State Model 4: Content / Account Configuration <br>
 ![AdminContentStateDiagram (1)](https://github.com/user-attachments/assets/823e62ad-64e9-40c6-b22e-d6c6bcaafccf)
 
 Description:
 The content / account state diagram shows the four states of a modifiable content that the admin or general user can configure. It is first opened for modification, previewed, confirmed, and then saved. Between the preview and confirmed states, it can go back to being modified.
 
-# State Model 5:
+## State Model 5:
 ![image](https://github.com/user-attachments/assets/ef1233ab-1f43-49ae-92e5-ca14571c042b)
 
 Description:
@@ -157,3 +157,20 @@ the ER component also accesses the ER Queue and provides the Visit Notes interfa
 
 
 # Deployment Diagram
+![DeploymentDiagram](https://github.com/user-attachments/assets/1e5ed602-bfd8-4ae8-9a2a-329da66a1c7f)
+
+Description:
+The above diagram contains the devices and environments required for the Mister ED system to operate.
+
+Devices:
+- Client Devices - the device that all users use to access the web application including PC’s and mobile phones
+- Application Server - the application server is the execution environment of the application, and it is controlled primarily by FLASK_ENV
+
+Components:
+- Triage Queue - queue that maintains the patient's position for a virtual triage
+- Triage - a form that allows the patient to communicate their symptoms with the nurse conducting the triage
+- Nurse Evaluation - the steps given to the patient after finishing the triage
+- ED Queue - a queue that updates the capacity of emergency departments and allows patients to enqueue and dequeue
+
+Artifacts:
+- Web Application - the web application stack uses HTML, CSS, and Flask.
