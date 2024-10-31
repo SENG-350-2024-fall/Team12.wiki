@@ -30,10 +30,6 @@ In our design, the singleton pattern can be used for a logger. Loggers are usefu
  - Can our system recover from faults?
  - Can our system prevent faults?
 
-## Tactic Name - sample
-Code Implementation - sample:
-Testing - sample:
-
 ## Heartbeat - Detect Faults
 ### Code Implementation:
 The system shall routinely send a heartbeat signal, that shall be logged for inspection/monitoring <br>
@@ -51,7 +47,7 @@ When logged in as an Admin, The system should correctly respond to a ping reques
 The system shall detect erroneous inputs for passwords, incorrect registration data, as well as failed insertions into databases and<br> 
 1.) Alert the user of the error <br>
 2.) Ensure the system is restored to a correct previous state
-### Testing
+### Testing:
 Test that the system correctly recovers from incorrect inputs for login passwords, and user registration data.
 
 ## Rollback - Recover From Faults
@@ -63,5 +59,5 @@ Test inserting bad data, ensure the data is not inserted and the database is kep
 ## Transactions - Prevent Faults
 ### Code Implementation:
 The system shall use transactions when attempting to insert to our databases, to ensure that only acceptable data is inserted into the databases.
-### Testing 
+### Testing:
 Test that the system correctly aborts transactions when incorrectly formatted data is attempted to be inserted into the databases.
