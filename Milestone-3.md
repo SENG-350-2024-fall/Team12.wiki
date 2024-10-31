@@ -30,6 +30,16 @@ In our design, the singleton pattern can be used for a logger. Loggers are usefu
  - Can our system recover from faults?
  - Can our system prevent faults?
 
+## Tactic Name - sample
+Code Implementation - sample:
+Testing - sample:
+
+## Heartbeat
+Code Implementation:
+The system shall routinely send a heartbeat signal, that shall be logged for inspection/monitoring
+Testing:
+The outputs of the heartbeat functionality shall be logged to a text file and compared against expected results
+
 ## Tactic Name
-## Code Implementation
-## Testing
+Code Implementation:
+Testing:
