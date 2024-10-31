@@ -1,10 +1,11 @@
 # Design Patterns
 ## State Pattern
 The states and their corresponding behaviours can be modelled using conditional statements (if or switch). However, the code becomes difficult to maintain and bloated if more states and state-dependent behaviours are added to an object. To resolve this problem, the State pattern creates new classes for all possible states of an object and their state-specific behaviours.
-In our design, the State pattern will be used for objects that will be interacting with queues. This includes the Patient Triage Form and the Patient. The Patient Triage Form and Patient can be out of the queue, in the queue, and the front of the queue. Respectively, these states are called OutQueue, InQueue, and FrontQueue.
+In our design, the State pattern will be used for objects that will be interacting with queues. These objects includes the Patient Triage Form and the Patient. The Patient Triage Form and Patient can be out of the queue, in the queue, and the front of the queue. Respectively, these states are called OutQueue, InQueue, and FrontQueue.
 
 The Patient Triage Form state-specific behaviours are: Submit, to transition between OutQueue and InQueue; GetStatus, to return the current queue position and transition between InQueue and FrontQueue; Notify, to relay triage result and transition between InQueue to OutQueue.
-The Patient state-specific behaviours are: EnterQueue, to transition between OutQueue and InQueue; LeaveQueue to transition between InQueue to Outqueue or FrontQueue to OutQueue; GetStatus, to return current queue position and transition between InQueue and FrontQueue; Notify, to inform patient they’re in front of the queue.
+
+The Patient state-specific behaviours are: EnterQueue, to transition between OutQueue and InQueue; LeaveQueue to transition between InQueue to OutQueue or FrontQueue to OutQueue; GetStatus, to return current queue position and transition between InQueue and FrontQueue; Notify, to inform patient they’re in front of the queue.
 
 ## Chain of Responsibility Pattern
 The Chain of Responsibility (CoR) pattern provides a maintainable way to process requests. A request and its content is passed from the client to a handler, and the handler may process or pass it to the next handler. There are two scenarios a CoR operates. The first is that if a handler can process a request, it does so and doesn’t pass the request further down a chain. The second is that a request must pass all handlers in order to be processed.
