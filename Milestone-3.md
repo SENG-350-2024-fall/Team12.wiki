@@ -34,12 +34,26 @@ In our design, the singleton pattern can be used for a logger. Loggers are usefu
 Code Implementation - sample:
 Testing - sample:
 
-## Heartbeat
+## Heartbeat - Detect Faults
 ### Code Implementation:
 The system shall routinely send a heartbeat signal, that shall be logged for inspection/monitoring <br>
 ### Testing:
 The outputs of the heartbeat functionality shall be logged to a text file and compared against expected results<br>
 
+## Ping/Echo - Detect Faults
+### Code Implementation:
+The system shall provide functionality for the admin user class to manually ping the system to determine the availability status of the system. This is intended to act as a backup in case the Heartbeat fails. Once pinged by an Admin, the system shall return an echo if it is up and running.
+### Testing:
+When logged in as an Admin, The system should correctly respond to a ping request and echo back.
+
+## Exception Handling - Recover From Faults
+### Code Implementation:
+The system shall detect erroneous inputs for passwords, incorrect registration data, as well as failed insertions into databases and<br> 
+1.) Alert the user of the error <br>
+2.) Ensure the system is restored to a correct previous state
+### Testing
+Test that the system correctly recovers from incorrect inputs for login passwords, and user registration data.
+
 ## Tactic Name
-Code Implementation:
-Testing:
+### Code Implementation:
+### Testing:
