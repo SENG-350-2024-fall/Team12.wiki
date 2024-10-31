@@ -23,3 +23,10 @@ In our design, the Decorator pattern will be used for the different user roles. 
 The Singleton pattern restricts a class to one instance and provides a global access point to this instance. This lets us control access to shared resources like databases or files. The two common steps to implement a Singleton pattern is privatising the default constructor, and creating a static method to call the constructor. A private constructor prevents other objects from creating a new object. The static method only creates a new object if none exists and otherwise returns the cached object.
 
 In our design, the singleton pattern can be used for a logger. Loggers are useful for the architectural tactic testability. Only one logger needs to be created, and the flow of information is unidirectional; information from the application flows into the logger. Note: this may not be feasible for this project's timeline.
+
+# Architecture Tactics - Availability
+## Checklist:
+
+## <Tactic Name>
+## Code Implementation
+## Testing
