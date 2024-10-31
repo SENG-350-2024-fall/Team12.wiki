@@ -54,6 +54,14 @@ The system shall detect erroneous inputs for passwords, incorrect registration d
 ### Testing
 Test that the system correctly recovers from incorrect inputs for login passwords, and user registration data.
 
-## Tactic Name
+## Rollback - Recover From Faults
 ### Code Implementation:
+The system shall be able to roll back failed transactions when insertions to databases fail
 ### Testing:
+Test inserting bad data, ensure the data is not inserted and the database is kept in a correct state
+
+## Transactions - Prevent Faults
+### Code Implementation:
+The system shall use transactions when attempting to insert to our databases, to ensure that only acceptable data is inserted into the databases.
+### Testing 
+Test that the system correctly aborts transactions when incorrectly formatted data is attempted to be inserted into the databases.
