@@ -27,6 +27,6 @@ In our design, the singleton pattern can be used for a logger. Loggers are usefu
 # Architecture Tactics - Availability
 ## Checklist:
 
-## <Tactic Name>
+## Tactic Name
 ## Code Implementation
 ## Testing
