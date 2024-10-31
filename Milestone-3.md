@@ -35,9 +35,9 @@ Code Implementation - sample:
 Testing - sample:
 
 ## Heartbeat
-Code Implementation:
+Code Implementation: <br>
 The system shall routinely send a heartbeat signal, that shall be logged for inspection/monitoring
-Testing:
+Testing: <br>
 The outputs of the heartbeat functionality shall be logged to a text file and compared against expected results
 
 ## Tactic Name
