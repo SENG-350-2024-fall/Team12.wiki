@@ -20,11 +20,6 @@ The Chain of Responsibility (CoR) pattern provides a maintainable way to process
 
 In our design, we can implement the first operation in the user interface such as dropdown-menus and side-menus. We will design the HTML template in a way we can target specific elements to style with CSS or adopt JavaScript functionality. The second operation can be used for the login process and the triage process. The login process requires both the username and password to be correct to log into a given account.
 
-## Strategy Pattern
-The Strategy pattern allows a class to do something specific in a lot of different ways. It extracts the methods into separate classes, called strategies, and has the original class, called context, that delegates the work to the now removed strategies.
-
-In our design, the Strategy pattern will be used to for the queue. The algorithm used For context, the triage form, and subsequently its queue, is available to all patients. However, patients can only access the queue for the emergency department if the nurse triaging approved their eligibility. Additionally, the emergency department queue is only accessible after the triage form queue. The Strategy pattern will alter what the view function outputs.
-
 ## Decorator Pattern
 In our design, the Decorator pattern will be used for the different user roles. We have a total of four roles: patient, nurse, doctor, and administrator. The pages the patient can view are home, login, dashboard, registration, emergency departments, and triage. The pages the nurse can view are home, login, dashboard, triage. The pages the doctor can see are home, login, dashboard, triage. The administrators can view all the pages.
 
