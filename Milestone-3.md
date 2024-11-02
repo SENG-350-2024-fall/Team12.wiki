@@ -65,3 +65,10 @@ Test inserting bad data, ensure the data is not inserted and the database is kep
 The system shall use transactions when attempting to insert to our databases, to ensure that only acceptable data is inserted into the databases.
 ### Testing:
 Test that the system correctly aborts transactions when incorrectly formatted data is attempted to be inserted into the databases.
+
+# Updated UML Diagrams
+
+## Class Diagram
+![SENG350_ClassDiagramV2](https://github.com/user-attachments/assets/9cf8f102-d9f9-4ac7-af55-e4469424ff8b)
+
+The class diagram now includes the context, state interface and concrete states from the state pattern.
