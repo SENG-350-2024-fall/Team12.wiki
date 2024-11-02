@@ -1,11 +1,19 @@
 # Design Patterns
 ## State Pattern
 The states and their corresponding behaviours can be modelled using conditional statements (if or switch). However, the code becomes difficult to maintain and bloated if more states and state-dependent behaviours are added to an object. To resolve this problem, the State pattern creates new classes for all possible states of an object and their state-specific behaviours.
-In our design, the State pattern will be used for objects that will be interacting with queues. These objects includes the Patient Triage Form and the Patient. The Patient Triage Form and Patient can be out of the queue, in the queue, and the front of the queue. Respectively, these states are called OutQueue, InQueue, and FrontQueue.
+In our design, we will use the State pattern twice. We will use it for the Patient Triage Form and the Patient ED Queue because they are objects that will be queued. They share the same three states: OutQueue, InQueue, and FrontQueue. Respectively, these states observed when the objects are out of a queue, when they are in a queue, and when they are at the front of the queue.
 
 The Patient Triage Form state-specific behaviours are: Submit, to transition between OutQueue and InQueue; GetStatus, to return the current queue position and transition between InQueue and FrontQueue; Notify, to relay triage result and transition between InQueue to OutQueue.
 
-The Patient state-specific behaviours are: EnterQueue, to transition between OutQueue and InQueue; LeaveQueue to transition between InQueue to OutQueue or FrontQueue to OutQueue; GetStatus, to return current queue position and transition between InQueue and FrontQueue; Notify, to inform patient they’re in front of the queue.
+The Patient ED Queue state-specific behaviours are: EnterQueue, to transition between OutQueue and InQueue; LeaveQueue to transition between InQueue to OutQueue or FrontQueue to OutQueue; GetStatus, to return current queue position and transition between InQueue and FrontQueue; Notify, to inform patient they’re in front of the queue.
+
+![SENG350_StatePatternPTF](https://github.com/user-attachments/assets/54b6e882-cdee-4d06-bc02-cf95709926a8)
+
+Figure 1. State Pattern for the Patient Triage Form
+
+![SENG350_StatePatternPEDQ](https://github.com/user-attachments/assets/fffeea50-af87-45d0-8d7e-c6bcb295a1b1)
+
+FIgure 2. State Pattern for the Patient ED Queue
 
 ## Chain of Responsibility Pattern
 The Chain of Responsibility (CoR) pattern provides a maintainable way to process requests. A request and its content is passed from the client to a handler, and the handler may process or pass it to the next handler. There are two scenarios a CoR operates. The first is that if a handler can process a request, it does so and doesn’t pass the request further down a chain. The second is that a request must pass all handlers in order to be processed.
@@ -15,7 +23,7 @@ In our design, we can implement the first operation in the user interface such a
 ## Strategy Pattern
 The Strategy pattern allows a class to do something specific in a lot of different ways. It extracts the methods into separate classes, called strategies, and has the original class, called context, that delegates the work to the now removed strategies.
 
-In our design, the Strategy pattern will be used to view the queue status. For context, the triage form, and subsequently its queue, is available to all patients. However, patients can only access the queue for the emergency department if the nurse triaging approved their eligibility. Additionally, the emergency department queue is only accessible after the triage form queue. The Strategy pattern will alter what the view function outputs.
+In our design, the Strategy pattern will be used to for the queue. The algorithm used For context, the triage form, and subsequently its queue, is available to all patients. However, patients can only access the queue for the emergency department if the nurse triaging approved their eligibility. Additionally, the emergency department queue is only accessible after the triage form queue. The Strategy pattern will alter what the view function outputs.
 
 ## Decorator Pattern
 In our design, the Decorator pattern will be used for the different user roles. We have a total of four roles: patient, nurse, doctor, and administrator. The pages the patient can view are home, login, dashboard, registration, emergency departments, and triage. The pages the nurse can view are home, login, dashboard, triage. The pages the doctor can see are home, login, dashboard, triage. The administrators can view all the pages.
@@ -23,7 +31,7 @@ In our design, the Decorator pattern will be used for the different user roles. 
 ## Singleton Pattern
 The Singleton pattern restricts a class to one instance and provides a global access point to this instance. This lets us control access to shared resources like databases or files. The two common steps to implement a Singleton pattern is privatising the default constructor, and creating a static method to call the constructor. A private constructor prevents other objects from creating a new object. The static method only creates a new object if none exists and otherwise returns the cached object.
 
-In our design, the singleton pattern can be used for a logger. Loggers are useful for the architectural tactic testability. Only one logger needs to be created, and the flow of information is unidirectional; information from the application flows into the logger. Note: this may not be feasible for this project's timeline.
+In our design, the singleton pattern will be used for our database. We only need one database for all our tables and can fetch data from the tables as needed through a global access point.
 
 # Architecture Tactics - Availability
 ## Checklist:
