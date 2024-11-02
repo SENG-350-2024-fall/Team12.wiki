@@ -7,21 +7,30 @@ The Patient Triage Form state-specific behaviours are: Submit, to transition bet
 
 The Patient ED Queue state-specific behaviours are: EnterQueue, to transition between OutQueue and InQueue; LeaveQueue to transition between InQueue to OutQueue or FrontQueue to OutQueue; GetStatus, to return current queue position and transition between InQueue and FrontQueue; Notify, to inform patient they’re in front of the queue.
 
-![SENG350_StatePatternPTF](https://github.com/user-attachments/assets/54b6e882-cdee-4d06-bc02-cf95709926a8)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/54b6e882-cdee-4d06-bc02-cf95709926a8"><br><br>
+  Figure 1. State Pattern for the Patient Triage Form
+</p>
 
-Figure 1. State Pattern for the Patient Triage Form
-
-![SENG350_StatePatternPEDQ](https://github.com/user-attachments/assets/fffeea50-af87-45d0-8d7e-c6bcb295a1b1)
-
-FIgure 2. State Pattern for the Patient ED Queue
+<p align="center">
+  <br><br><img src="https://github.com/user-attachments/assets/fffeea50-af87-45d0-8d7e-c6bcb295a1b1"><br><br>
+  Figure 2. State Pattern for the Patient ED Queue
+</p>
 
 ## Chain of Responsibility Pattern
 The Chain of Responsibility (CoR) pattern provides a maintainable way to process requests. A request and its content is passed from the client to a handler, and the handler may process or pass it to the next handler. There are two scenarios a CoR operates. The first is that if a handler can process a request, it does so and doesn’t pass the request further down a chain. The second is that a request must pass all handlers in order to be processed.
 
 In our design, we can implement the first operation in the user interface such as dropdown-menus and side-menus. We will design the HTML template in a way we can target specific elements to style with CSS or adopt JavaScript functionality. The second operation can be used for the login process and the triage process. The login process requires both the username and password to be correct to log into a given account.
 
-## Decorator Pattern
-In our design, the Decorator pattern will be used for the different user roles. We have a total of four roles: patient, nurse, doctor, and administrator. The pages the patient can view are home, login, dashboard, registration, emergency departments, and triage. The pages the nurse can view are home, login, dashboard, triage. The pages the doctor can see are home, login, dashboard, triage. The administrators can view all the pages.
+## Factory Method Pattern
+The Factory Method pattern provides the superclass with an interface to create objects, but the task of creating these objects are delegated to the subclasses. The encapsulation of the object creation logic helps maintain app integrity, scalability, and maintainability.
+
+In our design, the Factory Method pattern will be used for the different dashboards. We have a total of four user types: patient, nurse, doctor, and administrator. The dashboard interface will alter depending on the user type. Our main priority will be the patient and nurse dashboard. Employing the Factory Method pattern will let us easily add additional dashboards, like the doctor and administrator dashboards, in the future with ease.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/c1573d20-570d-44a2-8cf5-fe47453539ae"><br><br>
+  Figure 3. Dashboard Factory
+</p>
 
 ## Singleton Pattern
 The Singleton pattern restricts a class to one instance and provides a global access point to this instance. This lets us control access to shared resources like databases or files. The two common steps to implement a Singleton pattern is privatising the default constructor, and creating a static method to call the constructor. A private constructor prevents other objects from creating a new object. The static method only creates a new object if none exists and otherwise returns the cached object.
@@ -69,6 +78,8 @@ Test that the system correctly aborts transactions when incorrectly formatted da
 # Updated UML Diagrams
 
 ## Class Diagram
-![SENG350_ClassDiagramV2](https://github.com/user-attachments/assets/9cf8f102-d9f9-4ac7-af55-e4469424ff8b)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/ac599f58-2aa2-47a5-be0d-3f8adf855421">
+</p>
 
-The class diagram now includes the context, state interface and concrete states from the state pattern.
+The class diagram now includes the State patterns and the Factory Method patterns.
