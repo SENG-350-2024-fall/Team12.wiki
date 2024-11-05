@@ -18,6 +18,11 @@ Nahir:
  - Updated System Description
  - Added ping/echo and heartbeat availability tactics
 
+Josephine:
+ - Design Patterns
+ - Patient Triage Form
+ - Updated Class Diagram
+
 # Design Patterns
 ## State Pattern
 The states and their corresponding behaviours can be modelled using conditional statements (if or switch). However, the code becomes difficult to maintain and bloated if more states and state-dependent behaviours are added to an object. To resolve this problem, the State pattern creates new classes for all possible states of an object and their state-specific behaviours.
