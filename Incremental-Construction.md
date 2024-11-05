@@ -9,12 +9,13 @@ CONSTRUCTION GOALS:
  ALL GOALS ACHIEVED FOR MILESTONE 1
 
  SPRINT TWO
- - Virtual Triage: implement forms for submission, use HTML, CSS, and Flask to update Patient Triage Info (PTI) Queue 
+ - Virtual Triage: implement forms for patients to fill out, use HTML, and CSS.
  - Implement availability tactics: Transactions, rollback, ping/echo, and heartbeat
- - PTI Forms: Add auto scoring system for PTI forms
- - Nurse Portal: implement Nurse login and functionality for viewing submitted PTI forms
- - Nurse Portal: implement functionality for Nurses to either admit PTI forms to the ER Queue, or recommend alternative care (discard    form)
+ - Nurse Portal: implement Nurse login, separate than Patient user
  
+ ALL GOALS ABOVE MET FOR MILESTONE 3, NURSE VIEWING PTI FORMS MOVED TO MILESTONE 4
  SPRINT THREE
+ - PTI Forms: Add auto scoring system for PTI forms
  - Triage Notes: implement fully functioning triage note forms and validation check
  - Patient Visit Notes: implement PVN forms and databases for storage
+ - Nurse Portal: implement functionality for Nurses to view forms, then admit Patientsto the ER Queue, or recommend alternative care (discard    form)
