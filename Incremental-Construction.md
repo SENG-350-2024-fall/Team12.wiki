@@ -10,6 +10,7 @@ CONSTRUCTION GOALS:
 
  SPRINT TWO
  - Virtual Triage: implement forms for submission, use HTML, CSS, and Flask to update Patient Triage Info (PTI) Queue 
+ - Implement availability tactics: Transactions, rollback, ping/echo, and heartbeat
  - PTI Forms: Add auto scoring system for PTI forms
  - Nurse Portal: implement Nurse login and functionality for viewing submitted PTI forms
  - Nurse Portal: implement functionality for Nurses to either admit PTI forms to the ER Queue, or recommend alternative care (discard    form)
