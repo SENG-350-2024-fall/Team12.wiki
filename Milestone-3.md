@@ -1,4 +1,7 @@
-# Contributions
+# Contribution Summary
+Ryan:
+ - Implemented transactions and rollback availability tactics for user databases
+ - updated Incremental Construction goals
 
 
 # Design Patterns
