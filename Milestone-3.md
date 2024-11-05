@@ -1,8 +1,22 @@
+# Updated System Description
+The Mister Ed system will help address overloaded and overcrowded Emergency Departments (EDs). The system will display the availability and load of an ED and assist patients in determining whether they need to visit based on a "virtual triage." If it is determined that a patient needs to visit an ED, they can wait at home until notified about availability. The system has four primary actors: Nurse, Patient, System Administrator, and ER Physician, each interacting with the system differently to enhance the efficiency of Emergency Departments.
+
+A Patient is expected to create an account and enter details such as their name, location, health card number, etc.—information that can be used to identify and track the patient’s records. The patient will then have the opportunity to see the capacities of nearby EDs by setting their location and radius preferences in their account. The patient will then complete the virtual triage, which will determine if they need to go to the ER. If they do need to go to the ER, they can enter a queue for their desired ER, which they searched for earlier. Once it’s their time to go to the ER (top of the queue), they will be notified.
+
+The Nurse also has unique capabilities within the Mister Ed system. Nurses have their own accounts, which allow them to update the availability of the ED, assess registered patients through virtual triage, and if necessary, conduct an in-person triage. Nurses determine whether a patient needs to visit the ER and can add them to the ER's queue accordingly. If time permits, the system may also support nurses in providing alternative solutions for patients who do not need to visit the ER.
+
+The Administrator uses Mister Ed to coordinate and communicate with healthcare providers to ensure patients receive the highest quality of care and service. Administrators are responsible for managing patient health information and visit history, modifying content, monitoring key performance indicators, troubleshooting system issues, and addressing or opening support tickets.
+
+The ER Physician actor has access to their own version of Mister Ed, where they can view the Patient Queue, which lists patients who have completed virtual triage. From here, they can review each patient’s triage information and health history to prepare for their arrival at the ER. Additional features like creating Visit Notes for a patient's visit and providing Follow-Up Instructions will be developed if time allows.
+
 # Contribution Summary
 Ryan:
  - Implemented transactions and rollback availability tactics for user databases
  - updated Incremental Construction goals
 
+Nahir:
+ - Updated System Description
+ - Added ping/echo and heartbeat availability tactics
 
 # Design Patterns
 ## State Pattern
