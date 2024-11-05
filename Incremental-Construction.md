@@ -14,6 +14,7 @@ CONSTRUCTION GOALS:
  - Nurse Portal: implement Nurse login, separate than Patient user
  
  ALL GOALS ABOVE MET FOR MILESTONE 3, NURSE VIEWING PTI FORMS MOVED TO MILESTONE 4
+
  SPRINT THREE
  - PTI Forms: Add auto scoring system for PTI forms
  - Triage Notes: implement fully functioning triage note forms and validation check
