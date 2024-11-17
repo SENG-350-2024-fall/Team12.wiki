@@ -18,7 +18,10 @@
 
 
 ##### Element Catalog
-**MisterEd App**
+
+MisterEd App:
+
+The MisterEd System Contains several Modules that work together to provide Patients with the opportunity to submit Virtual Triage Forms to be assessed by Nurses. Nurses may then admit Patients to an ER Queue where Doctors can view their Triage Forms in preparation for treatment.
 
 ### C&C View
 
