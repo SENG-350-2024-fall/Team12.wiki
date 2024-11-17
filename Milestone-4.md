@@ -14,6 +14,8 @@
 #### Top Level Module Uses View
 ##### Primary Presentation
 
+##### Element Catalog
+
 ### C&C View
 
 ### Allocation View
