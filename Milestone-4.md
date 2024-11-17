@@ -16,6 +16,40 @@
 ##### Primary Presentation
 ![image](https://github.com/user-attachments/assets/f2cef183-6934-4b1c-a094-a2799ac89283)
 
+## Element Catalog
+
+MisterED App:
+
+The MisterEd System Contains several Modules that work together to provide Patients with the opportunity to submit Virtual Triage Forms to be assessed by Nurses. Nurses may then admit Patients to an ER Queue where Doctors can view their Triage Forms in preparation for treatment.
+
+Consumer Website:
+
+The point of interaction for Users such as Patients, Nurses and Doctors.
+
+Triage Service:
+
+Provides Patients the ability to submit Virtual Triage Forms for triaging.
+
+ER Availability Service:
+
+Provides Patients the ability to check capacities and wait times for ER's.
+
+Post Appointment Service:
+
+Provides Patients the ability to view Patient Visit Notes provided by Doctors post ER visit.
+
+Util:
+
+Contains two of the Availability Tactics implemented by the MisterEd System: Heartbeat and Ping/Echo.
+
+Flask:
+
+Python Framework for Web Apps
+
+sqlDB:
+
+Database for User Information.
+
 #### MisterEd Decomposition View
 ##### Primary Presentation
 ![image](https://github.com/user-attachments/assets/96f02c7f-6626-4cf6-a2e7-de3dc53bf489)
