@@ -23,6 +23,42 @@ MisterEd App:
 
 The MisterEd System Contains several Modules that work together to provide Patients with the opportunity to submit Virtual Triage Forms to be assessed by Nurses. Nurses may then admit Patients to an ER Queue where Doctors can view their Triage Forms in preparation for treatment.
 
+Queue:
+
+The Queue Module consists of two queues: TriageQueue and PatientER Queue. These Queues are necessary for the MisterEd System to properly organize incoming Patients.
+
+TriageQueue:
+
+The TriageQueue is used to queue completed Patient Triage Forms, so that they may be accessed by Nurses.
+
+PatientERQueue:
+
+The PatientERQueue is used to queue Patient Triage Forms that have been assessed by Nurses and determined to qualify to emergency treatment. The PatientERQueue is also used to determine wait times for Patients that are waiting for ER Treatment.
+
+MisterED:
+
+MisterED is the Web Interface presented to Users. It contains the Users, TriageForms, and ERManagament modules.
+
+Users:
+
+The Users module contains the four main actors of the MisterED System: Patients, Nurses, Doctors, and Admins. The System presents different functionalities to the four different Users based on use cases.
+
+TriageForm:
+
+The TriageForm module contains the information of the Reviewer and Creator of each form for traceability within the MisterEd System.
+
+ERManagement:
+
+The ERManagement module consists of the Notes and ERavailability submodules.
+
+Notes:
+
+This submodule contains the Patient Visit Notes that Doctors will provide for Patients post ER Visit
+
+ERavailability:
+
+This submodule contains the functionality for Patients to view ER waiting times, capacity, and locations.
+
 ### C&C View
 
 ### Allocation View
