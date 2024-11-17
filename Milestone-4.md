@@ -12,10 +12,10 @@
 ## Views
 ### Module Views
 
-![image](https://github.com/user-attachments/assets/17a536c2-b447-4437-a55f-d247ec8a703f)
-
 #### Top Level Module Uses View
 ##### Primary Presentation
+![image](https://github.com/user-attachments/assets/96f02c7f-6626-4cf6-a2e7-de3dc53bf489)
+
 
 ##### Element Catalog
 
