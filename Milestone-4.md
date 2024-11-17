@@ -18,9 +18,7 @@
 
 
 ##### Element Catalog
-- MisterEd App:
-
-test
+**MisterEd App**
 
 ### C&C View
 
