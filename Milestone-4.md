@@ -24,7 +24,7 @@ Describes how to use the template for an architecture view.
 Provides a brief description of the MisterEd application, its functional and quality attribute requirements.
 
 #### Views:
-Several architecture views are described, each in a separate wiki page. Each view describe a different structure of the system. There are module views, component & connector (C&C) views, and allocation views. The architecture views are the most important part of the document. More general information about the views can be found down below in the View overview section.
+Several architecture views are described, each in a separate wiki page. Each view describe a different structure of the system. There are module views, component & connector (C&C) views, and allocation views. The architecture views are the most important part of the document.
 
 #### Mapping Between Views: 
 Specify how elements in one view map to elements in another view for a few selected pairs of views.
@@ -36,6 +36,8 @@ Provides information about the software architecture. It describes the backgroun
 Contains a glossary of technical terms and acronyms used in the documentation that may not be familiar to all readers. It also contains a list of referenced materials.
 
 ## 2.0 How a View is Documented
+
+Each View is organized according to the template provided by Carnegie Mellon University https://wiki.sei.cmu.edu/confluence/display/SAD/Views
 
 ## 3.0 System Overview
 
