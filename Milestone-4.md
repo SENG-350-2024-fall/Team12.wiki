@@ -133,7 +133,7 @@ Patient Visit Notes:
 
 ER:
 
-- Emergency Room Class that contains information about ER's in the MisterEd System. We record Location, Max Capacity, and Current Capacity.
+- Emergency Room Class that contains information about ER's in the MisterEd System. We record Location, Max Capacity, and Current Occupancy.
 
 ### C&C View
 
