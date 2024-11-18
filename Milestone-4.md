@@ -176,7 +176,36 @@ ER:
 ### C&C View
 
 ### Allocation View
+The Allocation Views describes the resource distribution of MisterEd. Specifically, this section details the deployment view. It shows how the software components are assigned to hardware and/or execution environments in MisterEd.
 
+#### Primary Representation
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/3a3c9dec-37c2-4ab6-90d2-fab257d753bd" />
+</p>
+#### Element Catalog
+**\<\<device\>\><ins>:User Device</ins>**  
+The client devices used to access the web application, including the patients, nurses, doctors, and admins.  
+
+**\<\<device\>\><ins>:Web Server</ins>**  
+The MisterEd web server.  
+
+**\<\<execution environment\>\><ins>:Web Application</ins>**  
+The MisterEd web application. The microservices are built using Python and the Flask framework. The frontend is built using HTML and CSS.  
+
+**\<\<device\>\><ins>:Database Server</ins>**  
+The MisterEd application database server.  
+
+**\<\<execution environment\>\><ins>:RDBMS</ins>**  
+The relational database (SQLAlchemy) that stores user accounts (patient, nurse, doctor, and patient), triage forms and triage queue data, and ED and ED queue data.  
+
+**<ins>:User Schema</ins>**  
+The table that stores the user account information.  
+
+**<ins>:ED Schema</ins>**  
+The table that stores the emergency department information.  
+
+**<ins>:Triage Entry Schema</ins>**  
+The table that stores the triage information.
 ## Referenced Materials
 
 ## Glossary and Acronyms
