@@ -173,25 +173,25 @@ ER:
 
 - Emergency Room Class that contains information about ER's in the MisterEd System. We record Location, Max Capacity, and Current Occupancy.
 
-### C&C View
-#### Primary Representation
+### 4.2 C&C View
+#### 4.2.1 Primary Representation
 ![image](https://github.com/user-attachments/assets/941e025f-4925-4dc5-9d23-a6a8e0ce32ed)
 
-#### Element Catalog
+#### 4.2.2 Element Catalog
 
-#### Context Diagram
+#### 4.2.3 Context Diagram
 ![image](https://github.com/user-attachments/assets/117ff925-50cd-4d4d-8895-c3802d50c94d)
 
 
-### Allocation View
+### 4.3 Allocation View
 The Allocation Views describes the resource distribution of MisterEd. Specifically, this section details the deployment view. It shows how the software components are assigned to hardware and/or execution environments in MisterEd.
 
-#### Primary Representation
+#### 4.3.1Primary Representation
 <p align="center">
   <img src="https://github.com/user-attachments/assets/3a3c9dec-37c2-4ab6-90d2-fab257d753bd" />
 </p>
 
-#### Element Catalog
+#### 4.3.2 Element Catalog
 
 **\<\<device\>\><ins>:User Device</ins>**  
 The client devices used to access the web application, including the patients, nurses, doctors, and admins.  
@@ -216,6 +216,6 @@ The table that stores the emergency department information.
 
 **<ins>:Triage Entry Schema</ins>**  
 The table that stores the triage information.
-## Referenced Materials
+## 5.0 Referenced Materials
 
-## Glossary and Acronyms
+## 6.0 Glossary and Acronyms
