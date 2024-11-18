@@ -39,6 +39,16 @@ Contains a glossary of technical terms and acronyms used in the documentation th
 
 Each View is organized according to the template provided by Carnegie Mellon University https://wiki.sei.cmu.edu/confluence/display/SAD/Views
 
+### 2.1 Primary Presentation
+
+### 2.2 Element Catalog
+
+### 2.3 Variability Guide
+
+### 2.4 Other Information
+
+### 2.5 Related Views
+
 ## 3.0 System Overview
 
 The Mister Ed system will help address overloaded and overcrowded Emergency Departments (EDs). The system will display the availability and load of an ED and assist patients in determining whether they need to visit based on a "virtual triage." If it is determined that a patient needs to visit an ED, they can wait at home until notified about availability. The system has four primary actors: Nurse, Patient, and ER Physician, each interacting with the system differently to enhance the efficiency of Emergency Departments.
