@@ -97,8 +97,43 @@ ERavailability:
 
 - This submodule contains the functionality for Patients to view ER waiting times, capacity, and locations.
 
+#### Data Model
+##### Primary Presentation
 ![image](https://github.com/user-attachments/assets/955bb6c0-c9f5-47eb-89bf-ca3de70df83b)
 
+##### Element Catalog
+
+Users:
+
+- Parent Class for User Types. We store userid, username, password, and user type
+
+Patient:
+
+- Patient User Class. Extends User and adds functionality to submit Triage Forms and view ER Capacities as well as Patient Visit Notes
+
+Doctor:
+
+- Doctor User Class. Extends User and adds functionality to write Patient Visit Notes
+
+Admin:
+
+- Admin User Class. Extends User and allows for pinging MisterED System.
+
+Nurse:
+
+- Nurse User Class. Extends User and adds functionality to view Triage Forms and admit Patients to ER.
+
+Triage Form:
+
+- Form to be filled out and submitted by Patient. We record a Patient associated with the Form, as well as Symptoms, Medical History, and Medication being taking by the Patient.
+
+Patient Visit Notes:
+
+- Form to be filled out by the Doctor treating Patient. We record Doctor's Assessment, and Prescriptions and Recommendations.
+
+ER:
+
+- Emergency Room Class that contains information about ER's in the MisterEd System. We record Location, Max Capacity, and Current Capacity.
 
 ### C&C View
 
