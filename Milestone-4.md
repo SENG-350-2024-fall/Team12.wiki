@@ -7,7 +7,7 @@
 
 ## Documentation Roadmap
 
-###Scope and summary
+### Scope and summary
 This wiki describes the architecture of the MisterED application, which is part of SENG 350 lab project. MisterED is a medical services application that keeps track of ER capacities, remotely filters patients interested in coming to the ER, and organizes patient information and post-visit notes. 
 
 ## Architecture Background
