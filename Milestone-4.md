@@ -1,7 +1,7 @@
 # Mister Ed
 ### SENG 350 Team 12
 ### Software Architecture Document (SAD)
-**_Content Owner: NAMES_**
+**_Content Owner: Mateya Berezowsky **
 
 ***
 
