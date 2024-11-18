@@ -14,19 +14,26 @@ This wiki describes the architecture of the MisterED application, which is part 
 
 This architecture document is organized into the following sections:
 
-#### Documentation Roadmap: ####provides information about this document and its intended audience. It provides the roadmap and document overview.
+#### Documentation Roadmap: ####
+provides information about this document and its intended audience. It provides the roadmap and document overview.
 
-How a View is Documented: describes how to use the template for an architecture view.
+#### How a View is Documented: #### 
+describes how to use the template for an architecture view.
 
-System Overview: provides a brief description of the MisterEd application, its functional and quality attribute requirements.
+#### System Overview: #### 
+provides a brief description of the MisterEd application, its functional and quality attribute requirements.
 
-Views: several architecture views are described, each in a separate wiki page. Each view describe a different structure of the system. There are module views, component & connector (C&C) views, and allocation views. The architecture views are the most important part of the document. More general information about the views can be found down below in the View overview section.
+#### Views: #####
+ several architecture views are described, each in a separate wiki page. Each view describe a different structure of the system. There are module views, component & connector (C&C) views, and allocation views. The architecture views are the most important part of the document. More general information about the views can be found down below in the View overview section.
 
-Mapping Between Views: specify how elements in one view map to elements in another view for a few selected pairs of views.
+#### Mapping Between Views: #### 
+specify how elements in one view map to elements in another view for a few selected pairs of views.
 
-Rationale: provides information about the software architecture. It describes the background and rationale for the software architecture. It explains the constraints and influences that led to the current architecture, and it describes the major architectural approaches that have been utilized in the architecture.
+#### Rationale: #### 
+provides information about the software architecture. It describes the background and rationale for the software architecture. It explains the constraints and influences that led to the current architecture, and it describes the major architectural approaches that have been utilized in the architecture.
 
-Directory: contains a glossary of technical terms and acronyms used in the documentation that may not be familiar to all readers. It also contains a list of referenced materials.
+#### Directory: ####
+contains a glossary of technical terms and acronyms used in the documentation that may not be familiar to all readers. It also contains a list of referenced materials.
 
 ## System Overview
 
