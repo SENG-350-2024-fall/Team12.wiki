@@ -97,6 +97,7 @@ ERavailability:
 
 - This submodule contains the functionality for Patients to view ER waiting times, capacity, and locations.
 
+![image](https://github.com/user-attachments/assets/f26e4745-ca6e-41d7-99a6-df888426b5ce)
 
 
 ### C&C View
