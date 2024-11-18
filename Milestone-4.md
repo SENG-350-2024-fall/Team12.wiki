@@ -14,8 +14,7 @@ This wiki describes the architecture of the MisterED application, which is part 
 
 This architecture document is organized into the following sections:
 
-#### Documentation Roadmap: ####
-provides information about this document and its intended audience. It provides the roadmap and document overview.
+#### Documentation Roadmap: ####provides information about this document and its intended audience. It provides the roadmap and document overview.
 
 How a View is Documented: describes how to use the template for an architecture view.
 
