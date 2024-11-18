@@ -13,12 +13,19 @@ This wiki describes the architecture of the MisterED application, which is part 
 ### How the Document is Organized
 
 This architecture document is organized into the following sections:
-[Documentation Roadmap](https://wiki.sei.cmu.edu/confluence/display/SAD/Documentation+Roadmap+and+Overview): provides information about this document and its intended audience. It provides the roadmap and document overview.
-[How a View is Documented](https://wiki.sei.cmu.edu/confluence/display/SAD/How+a+View+Is+Documented): describes how to use the template for an architecture view.
-[System Overview](https://wiki.sei.cmu.edu/confluence/display/SAD/System+Overview): provides a brief description of the Adventure Builder application, its functional and quality attribute requirements.
-Views: several architecture views are described, each in a separate wiki page. Each view describe a different structure of the system. There are module views, component & connector (C&C) views, and allocation views. The architecture views are the most important part of the document. More general information about the views can be found down below in the [View overview](https://wiki.sei.cmu.edu/confluence/display/SAD/AdventureBuilder+Documentation+Roadmap#AdventureBuilderDocumentationRoadmap-View) section.
-[Mapping Between Views](https://wiki.sei.cmu.edu/confluence/display/SAD/MappingBetweenViews): specify how elements in one view map to elements in another view for a few selected pairs of views.
-[Rationale](https://wiki.sei.cmu.edu/confluence/display/SAD/Adventure+ArchitectureBackground): provides information about the software architecture. It describes the background and rationale for the software architecture. It explains the constraints and influences that led to the current architecture, and it describes the major architectural approaches that have been utilized in the architecture.
+
+Documentation Roadmap: provides information about this document and its intended audience. It provides the roadmap and document overview.
+
+How a View is Documented: describes how to use the template for an architecture view.
+
+System Overview: provides a brief description of the MisterEd application, its functional and quality attribute requirements.
+
+Views: several architecture views are described, each in a separate wiki page. Each view describe a different structure of the system. There are module views, component & connector (C&C) views, and allocation views. The architecture views are the most important part of the document. More general information about the views can be found down below in the View overview section.
+
+Mapping Between Views: specify how elements in one view map to elements in another view for a few selected pairs of views.
+
+Rationale: provides information about the software architecture. It describes the background and rationale for the software architecture. It explains the constraints and influences that led to the current architecture, and it describes the major architectural approaches that have been utilized in the architecture.
+
 Directory: contains a glossary of technical terms and acronyms used in the documentation that may not be familiar to all readers. It also contains a list of referenced materials.
 
 ## Architecture Background
