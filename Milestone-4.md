@@ -174,6 +174,14 @@ ER:
 - Emergency Room Class that contains information about ER's in the MisterEd System. We record Location, Max Capacity, and Current Occupancy.
 
 ### C&C View
+#### Primary Representation
+![image](https://github.com/user-attachments/assets/941e025f-4925-4dc5-9d23-a6a8e0ce32ed)
+
+#### Element Catalog
+
+#### Context Diagram
+![image](https://github.com/user-attachments/assets/117ff925-50cd-4d4d-8895-c3802d50c94d)
+
 
 ### Allocation View
 The Allocation Views describes the resource distribution of MisterEd. Specifically, this section details the deployment view. It shows how the software components are assigned to hardware and/or execution environments in MisterEd.
