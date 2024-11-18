@@ -182,7 +182,9 @@ The Allocation Views describes the resource distribution of MisterEd. Specifical
 <p align="center">
   <img src="https://github.com/user-attachments/assets/3a3c9dec-37c2-4ab6-90d2-fab257d753bd" />
 </p>
+
 #### Element Catalog
+
 **\<\<device\>\><ins>:User Device</ins>**  
 The client devices used to access the web application, including the patients, nurses, doctors, and admins.  
 
