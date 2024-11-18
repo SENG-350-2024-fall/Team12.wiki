@@ -5,37 +5,37 @@
 
 ***
 
-## Documentation Roadmap
+## 1.0 Documentation Roadmap
 
-### Scope and summary
+### 1.1 Scope and summary
 This wiki describes the architecture of the MisterED application, which is part of SENG 350 lab project. MisterED is a medical services application that keeps track of ER capacities, remotely filters patients interested in coming to the ER, and organizes patient information and post-visit notes. 
 
-### How the Document is Organized
+### 1.2 How the Document is Organized
 
 This architecture document is organized into the following sections:
 
-#### Documentation Roadmap: ####
+#### Documentation Roadmap: 
 Provides information about this document and its intended audience. It provides the roadmap and document overview.
 
-#### How a View is Documented: #### 
+#### How a View is Documented:
 Describes how to use the template for an architecture view.
 
-#### System Overview: #### 
+#### System Overview: 
 Provides a brief description of the MisterEd application, its functional and quality attribute requirements.
 
-#### Views: #####
+#### Views:
 Several architecture views are described, each in a separate wiki page. Each view describe a different structure of the system. There are module views, component & connector (C&C) views, and allocation views. The architecture views are the most important part of the document. More general information about the views can be found down below in the View overview section.
 
-#### Mapping Between Views: #### 
+#### Mapping Between Views: 
 Specify how elements in one view map to elements in another view for a few selected pairs of views.
 
-#### Rationale: #### 
+#### Rationale: 
 Provides information about the software architecture. It describes the background and rationale for the software architecture. It explains the constraints and influences that led to the current architecture, and it describes the major architectural approaches that have been utilized in the architecture.
 
-#### Directory: ####
+#### Directory:
 Contains a glossary of technical terms and acronyms used in the documentation that may not be familiar to all readers. It also contains a list of referenced materials.
 
-## System Overview
+## 2.0 System Overview
 
 The Mister Ed system will help address overloaded and overcrowded Emergency Departments (EDs). The system will display the availability and load of an ED and assist patients in determining whether they need to visit based on a "virtual triage." If it is determined that a patient needs to visit an ED, they can wait at home until notified about availability. The system has four primary actors: Nurse, Patient, and ER Physician, each interacting with the system differently to enhance the efficiency of Emergency Departments.
 
@@ -45,16 +45,16 @@ The Nurse also has unique capabilities within the Mister Ed system. Nurses have 
 
 The ER Physician actor has access to their own version of Mister Ed, where they can view the Patient Queue, which lists patients who have completed virtual triage. From here, they can review each patient’s triage information and health history to prepare for their arrival at the ER. Additional features like creating Visit Notes for a patient's visit and providing Follow-Up Instructions will be developed if time allows.
 
-## Architecture Background
+## 3.0 Architecture Background
 
-## Views
-### Module Views
+## 4.0 Views
+### 4.1 Module Views
 
-#### Top Level Module Uses View
-##### Primary Presentation
+#### 4.1.1 Top Level Module Uses View
+##### 4.1.1.1 Primary Presentation
 ![image](https://github.com/user-attachments/assets/f2cef183-6934-4b1c-a094-a2799ac89283)
 
-##### Element Catalog
+##### 4.1.1.2 Element Catalog
 
 MisterED App:
 
@@ -88,12 +88,12 @@ sqlDB:
 
 - Database for User Information.
 
-#### MisterEd Decomposition View
-##### Primary Presentation
+#### 4.1.2 MisterEd Decomposition View
+##### 4.1.2.1 Primary Presentation
 ![image](https://github.com/user-attachments/assets/96f02c7f-6626-4cf6-a2e7-de3dc53bf489)
 
 
-##### Element Catalog
+##### 4.1.2.2 Element Catalog
 
 MisterEd App:
 
@@ -135,11 +135,11 @@ ERavailability:
 
 - This submodule contains the functionality for Patients to view ER waiting times, capacity, and locations.
 
-#### Data Model
-##### Primary Presentation
+#### 4.1.3 Data Model
+##### 4.1.3.1 Primary Presentation
 ![image](https://github.com/user-attachments/assets/955bb6c0-c9f5-47eb-89bf-ca3de70df83b)
 
-##### Element Catalog
+##### 4.1.3.2 Element Catalog
 
 Users:
 
