@@ -35,7 +35,9 @@ Provides information about the software architecture. It describes the backgroun
 #### Directory:
 Contains a glossary of technical terms and acronyms used in the documentation that may not be familiar to all readers. It also contains a list of referenced materials.
 
-## 2.0 System Overview
+## 2.0 How a View is Documented
+
+## 3.0 System Overview
 
 The Mister Ed system will help address overloaded and overcrowded Emergency Departments (EDs). The system will display the availability and load of an ED and assist patients in determining whether they need to visit based on a "virtual triage." If it is determined that a patient needs to visit an ED, they can wait at home until notified about availability. The system has four primary actors: Nurse, Patient, and ER Physician, each interacting with the system differently to enhance the efficiency of Emergency Departments.
 
