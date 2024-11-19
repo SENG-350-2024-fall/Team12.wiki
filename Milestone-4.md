@@ -246,3 +246,23 @@ The table that stores the triage information.
 ## 6.0 Referenced Materials
 
 ## 7.0 Glossary and Acronyms
+| Term  | Definition |
+| ------------- | ------------- |
+| Allocation View | A view describing how software components are mapped to hardware and execution environments. |
+| Availability Tactic | Strategy that ensures an application is operational. |
+| C&C View | Component and Connector View: a view that describes the runtime behavior and interactions of components. |
+| Deployment View | A type of allocation view that describes how software components are distributed across physical devices or execution environments. |
+| ED | Emergency Department. |
+| ER | Emergency Room. |
+| Heartbeat | A method to check the availability of a system by sending periodic signals. |
+| MisterEd | A medical services application that allows patients to see the load of an ED and undergo a virtual triage to determine if they should go to the ED |
+| Module View | A view describing the system's components and their relationships. |
+| PatientERQueue | Queue of patients who have been assessed as needing to go to the ED. |
+| Ping/Echo | A method to check the availability of a system by sending a signal and waiting for a response. |
+| RDBMS | Relational Database Management System. |
+| SAD | Software Architecture Document: a document outlining the structure and design of a system. |
+| Schema | The structure of a database. |
+| TriageQueue | Queue of completed triage forms to be reviewed by a nurse. |
+| View | Representation of specific aspects of the software architecture. |
+| Virtual Triage | An online assessment to determine the urgency of a patient's condition. |
+| Virtual Triage Form | A form filled out by patients to provide symptoms, medical history, and medications being taken. |
