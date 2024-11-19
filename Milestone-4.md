@@ -62,7 +62,21 @@ May include rationale for design decisions or a Context Diagram
 
 Parent or other related View
 
-## 3.0 System Overview
+## 4.0 Architecture Background
+
+### 4.1 Problem Definition
+
+Canada has a health system crisis regarding emergency departments. They are overloaded and understaffed leaving patients to wait for long periods of time. 
+
+### 4.2 Purpose
+
+The purpose of MisterEd system is to alleviate the burden on the EDs. It provides users with the opportunity to triage virtually. Upon inspection by a health care staff, the users will be enqueued to the ED and notified if they are up next for an examination from the comfort of their home. Alternatively, if their situation isn't sever, they receive personalized recommendations such as visiting the urgent care clinic, scheduling an appointment with their primary physician, or taking over-the-counter medication.
+
+### 4.3 Scope
+
+TODO
+
+### 4.4 System Overview
 
 The Mister Ed system will help address overloaded and overcrowded Emergency Departments (EDs). The system will display the availability and load of an ED and assist patients in determining whether they need to visit based on a "virtual triage." If it is determined that a patient needs to visit an ED, they can wait at home until notified about availability. The system has four primary actors: Nurse, Patient, and ER Physician, each interacting with the system differently to enhance the efficiency of Emergency Departments.
 
@@ -72,12 +86,12 @@ The Nurse also has unique capabilities within the Mister Ed system. Nurses have 
 
 The ER Physician actor has access to their own version of Mister Ed, where they can view the Patient Queue, which lists patients who have completed virtual triage. From here, they can review each patient’s triage information and health history to prepare for their arrival at the ER. Additional features like creating Visit Notes for a patient's visit and providing Follow-Up Instructions will be developed if time allows.
 
-## 4.0 Architecture Background
-
 ## 5.0 Views
+
 This section contains the software architecture views, their respective elements, and applicable information such as a context diagram or a variability guide. The views included are the Module Views, C&C Views and Allocation View.
 
 ### 5.1 Module Views
+
 This sections introduces the module views that the MisterEd system comprises of. The purpose is to follow a modular design to achieve maintainability. In turn it will ensure the architect can support reusability and scalability. 
 
 #### 5.1.1 Top Level Module Uses View
