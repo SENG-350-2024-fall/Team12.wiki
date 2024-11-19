@@ -39,6 +39,9 @@ Contains a glossary of technical terms and acronyms used in the documentation th
 
 Each View is organized according to the template provided by Carnegie Mellon University https://wiki.sei.cmu.edu/confluence/display/SAD/Views
 
+Each View will have the following subsections:
+
+
 ### 2.1 Primary Presentation
 
 ### 2.2 Element Catalog
