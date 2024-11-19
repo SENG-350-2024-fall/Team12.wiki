@@ -8,7 +8,7 @@
 ## 1.0 Documentation Roadmap
 
 ### 1.1 Scope and summary
-This wiki describes the architecture of the MisterED application, which is part of SENG 350 lab project. MisterED is a medical services application that keeps track of ER capacities, remotely filters patients interested in coming to the ER, and organizes patient information and post-visit notes. 
+This wiki describes the architecture of the MisterED application, which is part of SENG 350 lab project. MisterED is a medical services application that keeps track of ER capacities, remotely filters patients interested in coming to the ER, and organizes patient information and post-visit notes.
 
 ### 1.2 How the Document is Organized
 
@@ -39,18 +39,18 @@ Contains a glossary of technical terms and acronyms used in the documentation th
 
 Each View is organized according to the template provided by Carnegie Mellon University https://wiki.sei.cmu.edu/confluence/display/SAD/Views
 
-Each View will have the following subsections:
+Each View will have some or all of following subsections:
 
 
 ### 2.1 Primary Presentation: A visual representation of the View
 
 ### 2.2 Element Catalog: a list of elements present in Primary Presentation, and their definitions
 
-### 2.3 Variability Guide: 
+### 2.3 Variability Guide: Points where the system can be parameterized or reconfigured
 
-### 2.4 Other Information
+### 2.4 Other Information: May include rationale for design decisions or a Context Diagram
 
-### 2.5 Related Views
+### 2.5 Related Views: Parent or other related View
 
 ## 3.0 System Overview
 
