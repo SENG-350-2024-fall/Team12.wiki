@@ -21,13 +21,11 @@ The subject of the review is the MisterEd SAD written by Team 12 for Seng 350
 | 8 | Do you find the documentation sufficient for identifying risks, gaps, or areas for improvement in the architecture? | Analysts | Documentation provides clear information for risk analysis and recommendations. Gaps are noted. | High |
 | 9 | Are there any tasks you cannot perform effectively due to missing, unclear, or overly complex details in the SAD? | Analysts | Tasks like risk assessment, decision-making, or planning should not be hindered by the documentation. Missing details are flagged. | High |
 | 10 | Do you agree with the prioritization of concerns in the documentation (e.g., security > scalability > performance)? If not, why? | Analysts | Concerns are prioritized logically and align with project goals. Analysts should note issues with prioritization. | Medium |
-
 | Advice |
+| --- |
+| Pre-review: Provide analysts with a quick walkthrough of the SAD to orient them to the structure and contents. Have analysts review the question set before reviewing the document to know which areas to focus on during the review. |
+| Review sessions: Use this question set to structure the review. Let analysts take their time to provide thoughtful answers. |
 
-Pre-review: Provide analysts with a quick walkthrough of the SAD to orient them to the structure and contents. Have Analysts review the question set before reviewing the document to know which areas to focus on during the review.
-Review sessions: Use this question set to structure the review. Let analysts take their time to provide thoughtful answers.
-|
-| --- | --- |
 
 4. Plan the details of the review  
 5. Perform the review  
