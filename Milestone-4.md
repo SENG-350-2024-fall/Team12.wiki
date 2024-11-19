@@ -75,7 +75,10 @@ The ER Physician actor has access to their own version of Mister Ed, where they 
 ## 4.0 Architecture Background
 
 ## 5.0 Views
+This section contains the software architecture views, their respective elements, and applicable information such as a context diagram or a variability guide. The views included are the Module Views, C&C Views and Allocation View.
+
 ### 5.1 Module Views
+This sections introduces the module views that the MisterEd system comprises of. The purpose is to follow a modular design to achieve maintainability. In turn it will ensure the architect can support reusability and scalability. 
 
 #### 5.1.1 Top Level Module Uses View
 ##### 5.1.1.1 Primary Presentation
@@ -238,7 +241,7 @@ Notes:
 
 
 ### 5.3 Allocation View
-The Allocation Views describes the resource distribution of MisterEd. Specifically, this section details the deployment view. It shows how the software components are assigned to hardware and/or execution environments in MisterEd.
+The Allocation View describes the resource distribution of the MisterEd system. Specifically, this section details the deployment view. It shows how the software components are assigned to hardware and/or execution environments in MisterEd.
 
 #### 5.3.1Primary Representation
 <p align="center">
