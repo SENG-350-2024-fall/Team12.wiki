@@ -2,9 +2,6 @@
 The review will check to ensure that the architecture can support multiple users' access to the system, store user details securely, is scalable, that our system accurately selects patients from the queue, and uptime.  
 2. Establish the subject of the review  
 3. Build or adapt appropriate question sets 
-4. Plan the details of the review  
-5. Perform the review  
-6. Analyze and summarize results  
 
 | Question set name: | Capturing the Analyst stakeholder and concerns  |
 | --- | --- |
@@ -12,3 +9,9 @@ The review will check to ensure that the architecture can support multiple users
 | Stakeholders|  |
 | Questions |  |
 | Advice |  |
+
+
+4. Plan the details of the review  
+5. Perform the review  
+6. Analyze and summarize results  
+
