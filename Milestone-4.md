@@ -206,6 +206,33 @@ ER:
 
 #### 5.2.2 Element Catalog
 
+PatientUI:
+- Interface for patients to view ER capacities, submit a triage, get notified of when to go to ED, and view notes from physician.
+
+NurseUI:
+- Interface for nurses to view the triage queue and patients' submitted triage
+
+PhysicianUI: 
+- Interface for physicians to view patients' triage information and add visit notes.
+
+AdminUI:
+- Interface for admins to monitor system status.
+
+UserDatabase: 
+- Stores account credentials.
+
+ERQueue:
+- Manages the queue for patients that need to visit the ED
+
+TriageQueue: 
+- Manages the queue for submitted triages to be reviewed by a nurse.
+
+TriageEntry:
+- Stores a patient's triage record
+
+Notes:
+- Stores notes added by physician after patient visit.
+
 #### 5.2.3 Context Diagram
 ![image](https://github.com/user-attachments/assets/117ff925-50cd-4d4d-8895-c3802d50c94d)
 
