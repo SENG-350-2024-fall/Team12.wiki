@@ -8,7 +8,7 @@ The review will check to ensure that the architecture can support multiple users
 
 | Question set name: | Capturing the Analyst stakeholder and concerns  |
 | --- | --- |
-| Purpose | Use this question set to assess the choice of data structures and framework |
+| Purpose | Use this question set to verify that the architecture documentation supports analysts' needs, ensuring detailed, complete, and clear views (module, C&C, and allocation) that align with their concerns and facilitate informed analysis |
 | Stakeholders|  |
 | Questions |  |
 | Advice |  |
