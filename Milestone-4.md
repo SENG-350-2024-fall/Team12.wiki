@@ -42,11 +42,11 @@ Each View is organized according to the template provided by Carnegie Mellon Uni
 Each View will have the following subsections:
 
 
-### 2.1 Primary Presentation
+### 2.1 Primary Presentation: A visual representation of the View
 
-### 2.2 Element Catalog
+### 2.2 Element Catalog: a list of elements present in Primary Presentation, and their definitions
 
-### 2.3 Variability Guide
+### 2.3 Variability Guide: 
 
 ### 2.4 Other Information
 
@@ -62,16 +62,16 @@ The Nurse also has unique capabilities within the Mister Ed system. Nurses have 
 
 The ER Physician actor has access to their own version of Mister Ed, where they can view the Patient Queue, which lists patients who have completed virtual triage. From here, they can review each patient’s triage information and health history to prepare for their arrival at the ER. Additional features like creating Visit Notes for a patient's visit and providing Follow-Up Instructions will be developed if time allows.
 
-## 3.0 Architecture Background
+## 4.0 Architecture Background
 
-## 4.0 Views
-### 4.1 Module Views
+## 5.0 Views
+### 5.1 Module Views
 
-#### 4.1.1 Top Level Module Uses View
-##### 4.1.1.1 Primary Presentation
+#### 5.1.1 Top Level Module Uses View
+##### 5.1.1.1 Primary Presentation
 ![image](https://github.com/user-attachments/assets/f2cef183-6934-4b1c-a094-a2799ac89283)
 
-##### 4.1.1.2 Element Catalog
+##### 5.1.1.2 Element Catalog
 
 MisterED App:
 
@@ -105,12 +105,12 @@ sqlDB:
 
 - Database for User Information.
 
-#### 4.1.2 MisterEd Decomposition View
-##### 4.1.2.1 Primary Presentation
+#### 5.1.2 MisterEd Decomposition View
+##### 5.1.2.1 Primary Presentation
 ![image](https://github.com/user-attachments/assets/96f02c7f-6626-4cf6-a2e7-de3dc53bf489)
 
 
-##### 4.1.2.2 Element Catalog
+##### 5.1.2.2 Element Catalog
 
 MisterEd App:
 
@@ -152,11 +152,11 @@ ERavailability:
 
 - This submodule contains the functionality for Patients to view ER waiting times, capacity, and locations.
 
-#### 4.1.3 Data Model
-##### 4.1.3.1 Primary Presentation
+#### 5.1.3 Data Model
+##### 5.1.3.1 Primary Presentation
 ![image](https://github.com/user-attachments/assets/955bb6c0-c9f5-47eb-89bf-ca3de70df83b)
 
-##### 4.1.3.2 Element Catalog
+##### 5.1.3.2 Element Catalog
 
 Users:
 
@@ -190,25 +190,25 @@ ER:
 
 - Emergency Room Class that contains information about ER's in the MisterEd System. We record Location, Max Capacity, and Current Occupancy.
 
-### 4.2 C&C View
-#### 4.2.1 Primary Representation
+### 5.2 C&C View
+#### 5.2.1 Primary Representation
 ![image](https://github.com/user-attachments/assets/941e025f-4925-4dc5-9d23-a6a8e0ce32ed)
 
-#### 4.2.2 Element Catalog
+#### 5.2.2 Element Catalog
 
-#### 4.2.3 Context Diagram
+#### 5.2.3 Context Diagram
 ![image](https://github.com/user-attachments/assets/117ff925-50cd-4d4d-8895-c3802d50c94d)
 
 
-### 4.3 Allocation View
+### 5.3 Allocation View
 The Allocation Views describes the resource distribution of MisterEd. Specifically, this section details the deployment view. It shows how the software components are assigned to hardware and/or execution environments in MisterEd.
 
-#### 4.3.1Primary Representation
+#### 5.3.1Primary Representation
 <p align="center">
   <img src="https://github.com/user-attachments/assets/3a3c9dec-37c2-4ab6-90d2-fab257d753bd" />
 </p>
 
-#### 4.3.2 Element Catalog
+#### 5.3.2 Element Catalog
 
 **\<\<device\>\><ins>:User Device</ins>**  
 The client devices used to access the web application, including the patients, nurses, doctors, and admins.  
@@ -233,6 +233,6 @@ The table that stores the emergency department information.
 
 **<ins>:Triage Entry Schema</ins>**  
 The table that stores the triage information.
-## 5.0 Referenced Materials
+## 6.0 Referenced Materials
 
-## 6.0 Glossary and Acronyms
+## 7.0 Glossary and Acronyms
