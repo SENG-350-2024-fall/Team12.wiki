@@ -42,15 +42,25 @@ Each View is organized according to the template provided by Carnegie Mellon Uni
 Each View will have some or all of following subsections:
 
 
-### 2.1 Primary Presentation: A visual representation of the View
+### 2.1 Primary Presentation: 
 
-### 2.2 Element Catalog: a list of elements present in Primary Presentation, and their definitions
+A visual representation of the View
 
-### 2.3 Variability Guide: Points where the system can be parameterized or reconfigured
+### 2.2 Element Catalog: 
 
-### 2.4 Other Information: May include rationale for design decisions or a Context Diagram
+A list of elements present in Primary Presentation, and their definitions
 
-### 2.5 Related Views: Parent or other related View
+### 2.3 Variability Guide: 
+
+Points where the system can be parameterized or reconfigured
+
+### 2.4 Other Information: 
+
+May include rationale for design decisions or a Context Diagram
+
+### 2.5 Related Views: 
+
+Parent or other related View
 
 ## 3.0 System Overview
 
