@@ -24,7 +24,8 @@ The subject of the review is the MisterEd SAD written by Team 12 for Seng 350
 
 | Advice |
 | --- |
-| Pre-review: Provide analysts with a quick walkthrough of the SAD to orient them to the structure and contents. Have analysts review the question set before reviewing the document to know which areas to focus on during the review. Review sessions: Use this question set to structure the review. Let analysts take their time to provide thoughtful answers. |
+| Pre-review: Provide analysts with a quick walkthrough of the SAD to orient them to the structure and contents. Have analysts review the question set before reviewing the document to know which areas to focus on during the review. 
+Review sessions: Use this question set to structure the review. Let analysts take their time to provide thoughtful answers. |
 
 
 
