@@ -9,7 +9,7 @@ The subject of the review is the MisterEd SAD written by Team 12 for Seng 350
 | Purpose | Use this question set to verify that the architecture documentation supports analysts' needs, ensuring detailed, complete, and clear views (module, C&C, and allocation) that align with their concerns and facilitate informed analysis |
 | Stakeholders and concerns: |  |
 
-| # | Physician_Views_Patient_Queue | 4a. Respondents | 4b. Expected Answers | 4c. Criticality |
+| # | Questions | 4a. Respondents | 4b. Expected Answers | 4c. Criticality |
 | --- | --- | --- | --- | --- |
 | 1 | What specific tasks or decisions do you need this architecture to support? | Analysts | Analysts provide detailed responses about tasks (e.g., risk analysis, resource planning). | High |
 | 2| Does the module view clearly define the components of the system? Are their responsibilities and dependencies sufficiently described? | Analysts | Each module is clearly defined with descriptions of its purpose and relationships to other modules. Missing or unclear modules should be flagged. | High |
