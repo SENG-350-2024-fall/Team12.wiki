@@ -1,6 +1,7 @@
 1. Establish purpose of the review  
 The purpose of the review is to verify the suitability of the SAD for supporting an evaluation.
 2. Establish the subject of the review  
+The subject of the review is the MisterEd SAD written by Team 12 for Seng 350
 3. Build or adapt appropriate question sets 
 
 | Question set name: | Capturing the Analyst stakeholder and concerns  |
