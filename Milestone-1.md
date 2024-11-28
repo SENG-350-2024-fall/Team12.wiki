@@ -196,7 +196,7 @@ Sept. 15, 2024. Doi:10.9778. [Online]. Available: https://www.cmajopen.ca/conten
 | Steps | 1. Nurse determines course of action for patient <br> 2. Nurse notifies patient of the instructions <br> 3. Nurse records instructions to patient's record |
 
 
-# System Administrator Use Case
+# ~~System Administrator Use Case~~
 ![image](https://github.com/user-attachments/assets/e53bb41a-9063-43e4-9153-a167b3ddc2d4)
 
 | Use Case   | Manage_Users |
