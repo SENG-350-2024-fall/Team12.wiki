@@ -29,8 +29,8 @@ Review sessions: Use this question set to structure the review. Let analysts tak
 
 
 
-4. Plan the details of the review
-Review process with Team 6 on November 22 in class session.
+4. Plan the details of the review  
+Review process with Team 6 on November 22 in class session.  
 Review process with Team 9 on November 28 in lab session.
 5. Perform the review  
 6. Analyze and summarize results  
