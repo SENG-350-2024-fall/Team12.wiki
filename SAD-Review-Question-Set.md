@@ -7,7 +7,7 @@ The subject of the review is the MisterEd SAD written by Team 12 for Seng 350
 | Question set name: | Capturing the Analyst stakeholder and concerns  |
 | --- | --- |
 | Purpose | Use this question set to verify that the architecture documentation supports analysts' needs, ensuring detailed, complete, and clear views (module, C&C, and allocation) that align with their concerns and facilitate informed analysis |
-| Stakeholders and concerns: |  |
+| Stakeholders and concerns: | Analyst |
 
 | # | Questions | 4a. Respondents | 4b. Expected Answers | 4c. Criticality |
 | --- | --- | --- | --- | --- |
