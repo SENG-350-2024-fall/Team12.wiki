@@ -37,7 +37,10 @@ Plan to give a quick overview of our SAD and the question set then ask for answe
 ![image](https://github.com/user-attachments/assets/ec9a1a7c-9e6d-4930-9cc8-aba4dd66ac32)
 
 6. Analyze and summarize results  
-Based on the results of the first review we learned:
+Based on the results of the first review we learned: SAD needs more detail generally, and more diagrams would help
+
 Based on the results of the second review we learned:
+
 Both reviews suggested:
+
 From this we changed:
