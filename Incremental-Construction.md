@@ -18,4 +18,4 @@ CONSTRUCTION GOALS:
  SPRINT THREE
  - PTI Forms: Add auto scoring system for PTI forms
  - Patient Visit Notes: implement PVN forms and databases for storage
- - Nurse Portal: implement functionality for Nurses to view forms, then admit Patientsto the ER Queue, or recommend alternative care (discard    form)
+ - Nurse Portal: implement functionality for Nurses to view forms, then admit Patients to the ER Queue, or recommend alternative care (discard    form)
