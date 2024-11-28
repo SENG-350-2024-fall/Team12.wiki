@@ -197,6 +197,7 @@ Sept. 15, 2024. Doi:10.9778. [Online]. Available: https://www.cmajopen.ca/conten
 
 
 # ~~System Administrator Use Case~~
+## Note: SYSTEM ADMINISTRATOR HAS BEEN REMOVED DUE TO TIME CONSTRAINTS
 ![image](https://github.com/user-attachments/assets/e53bb41a-9063-43e4-9153-a167b3ddc2d4)
 
 | Use Case   | Manage_Users |
