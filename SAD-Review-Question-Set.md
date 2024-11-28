@@ -32,5 +32,8 @@ Review sessions: Use this question set to structure the review. Let analysts tak
 4. Plan the details of the review  
 Review process with Team 6 on November 22 in class session.  
 Review process with Team 9 on November 28 in lab session.
+Plan to give a quick overview of our SAD and the question set then ask for answers to be inputted in a document for analysis afterwards. 
 5. Perform the review  
+![image](https://github.com/user-attachments/assets/ec9a1a7c-9e6d-4930-9cc8-aba4dd66ac32)
+
 6. Analyze and summarize results  
