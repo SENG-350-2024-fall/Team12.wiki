@@ -310,3 +310,9 @@ The table that stores the triage information.
 | View | Representation of specific aspects of the software architecture. |
 | Virtual Triage | An online assessment to determine the urgency of a patient's condition. |
 | Virtual Triage Form | A form filled out by patients to provide symptoms, medical history, and medications being taken. |
+
+## Appendix A
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/6489cb8b-4706-45b1-b9b1-7a3392997b5a"><br><br>
+  Figure A. Updated Class Diagram without the Admin class due to feasibility. Availability tactics still in tact.
+</p>
