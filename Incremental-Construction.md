@@ -19,3 +19,4 @@ CONSTRUCTION GOALS:
  - PTI Forms: Add auto scoring system for PTI forms
  - Patient Visit Notes: implement PVN forms and databases for storage
  - Nurse Portal: implement functionality for Nurses to view forms, then admit Patients to the ER Queue
+ - Dr Portal: 
