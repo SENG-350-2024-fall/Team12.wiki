@@ -43,6 +43,8 @@ Plan to give a quick overview of our SAD and the question set then ask for answe
 Based on the results of the first review we learned: SAD needs more detail generally, and more diagrams would help.
 
 Based on the results of the second review we learned:
+- Our C&C sockets were inverted in come cases.
+- Our singleton design pattern is not very scalable
 
 Both reviews suggested:
 
