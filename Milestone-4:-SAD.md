@@ -11,7 +11,7 @@
 This wiki describes the architecture of the MisterED application, which is part of SENG 350 lab project. MisterED is a medical services application that keeps track of ER capacities, remotely filters patients interested in coming to the ER, and organizes patient information and post-visit notes.
 
 ### 1.2 How the Document is Organized  
-**Documentation Roadmap and overview**: Serves as the software architecture document’s introduction and overview. It provides readers with a comprehensive guide on how to read the document, outlining the document’s purpose, structure, and intended audience.
+_**Documentation Roadmap and overview:**_ Serves as the software architecture document’s introduction and overview. It provides readers with a comprehensive guide on how to read the document, outlining the document’s purpose, structure, and intended audience.
 
 _**Architecture Background:**_ Provides historical context and valuable insights that designed the software architecture document. This section describes how an architectural views came to be, aiming to explain the design choices of a view and convince that the choices made are sound. In particular to the Mister Ed system architecture, it provides the functional and quality attribute requirements.
 
