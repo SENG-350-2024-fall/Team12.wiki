@@ -66,7 +66,7 @@ This sections introduces the module views that the MisterEd system comprises of.
 
 #### 3.1.1 Uses View
 ##### 3.1.1.1 Primary Presentation
-![image](https://github.com/user-attachments/assets/f2cef183-6934-4b1c-a094-a2799ac89283)
+![image](https://github.com/user-attachments/assets/59b8e24b-4691-43e9-b49a-d5f0c28d93fa)
 
 ##### 3.1.1.2 Element Catalog
 
