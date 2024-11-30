@@ -65,7 +65,7 @@ This section contains the software architecture views, their respective elements
 
 This sections introduces the module views that the MisterEd system comprises of. The purpose is to follow a modular design to achieve maintainability. In turn it will ensure the architect can support reusability and scalability. 
 
-#### 4.1.1 Top Level Module Uses View
+#### 4.1.1 Uses View
 ##### 4.1.1.1 Primary Presentation
 ![image](https://github.com/user-attachments/assets/f2cef183-6934-4b1c-a094-a2799ac89283)
 
@@ -103,7 +103,7 @@ sqlDB:
 
 - Database for User Information.
 
-#### 4.1.2 MisterEd Decomposition View
+#### 4.1.2 Decomposition View
 ##### 4.1.2.1 Primary Presentation
 ![image](https://github.com/user-attachments/assets/96f02c7f-6626-4cf6-a2e7-de3dc53bf489)
 
@@ -188,7 +188,9 @@ ER:
 
 - Emergency Room Class that contains information about ER's in the MisterEd System. We record Location, Max Capacity, and Current Occupancy.
 
-### 4.2 C&C View
+### 4.2 C&C View  
+The component-and-connecter view comprise of elements at runtime and their communication vehicles among components.
+#### 4.2.1 Client Server
 ##### 4.2.1.1 Primary Representation
 ![image](https://github.com/user-attachments/assets/941e025f-4925-4dc5-9d23-a6a8e0ce32ed)
 
@@ -267,25 +269,25 @@ The table that stores the triage information.
 </p>
 
 ##### 4.3.2.2 Element Catalog
-**\<\<artifact\>\> app.py**
+**\<\<artifact\>\> app.py**  
 This includes all the classes and back-end code required for the Mister Ed system functionality.
 
-**\<\<folder\>\> static**
+**\<\<folder\>\> static**  
 This folder contains all the necessary CSS templates that style the front-end.
 
-**\<\<files\>\> allCSSFiles.css**
+**\<\<files\>\> allCSSFiles.css**  
 This file represents all the CSS stylesheets used for the front-end. A general stylesheet is used when possible, otherwise separate stylesheets are used for the associated template.
 
-**\<\<folder\>\> templates**
+**\<\<folder\>\> templates**  
 This folder contains all the necessary HTML templates that the Mister Ed system renders.
 
-**\<\<files\>\> allHTMLTemplate.html**
+**\<\<files\>\> allHTMLTemplate.html**  
 This file represents all the HTML templates used for the front-end. The pages included in this scope are the: login, registration, patient, nurse, doctor, and admin dashboard, emergency departments, and the triage form.
 
-**\<\<folder\>\> instance**
+**\<\<folder\>\> instance**  
 This folder creates a single instance of the relational database that the Mister Ed system uses.
 
-**\<\<file\>\> heartbeat_log.txt>>**
+**\<\<file\>\> heartbeat_log.txt>>**  
 The file containing the heartbeat of the system, used to track the availability of the Mister Ed.
 
 ## 5.0 Referenced Materials  
