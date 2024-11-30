@@ -263,7 +263,7 @@ The table that stores the triage information.
 #### 4.3.2 Implementation View
 ##### 4.3.2.1 Primary Presentation
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/a2a54613-5b97-4fed-9049-6038054e7ef3" />
+  <img src="https://github.com/user-attachments/assets/56432e5a-b590-48b0-a13a-725316ba2a18" />
 </p>
 
 ##### 4.3.2.2 Element Catalog
@@ -284,6 +284,9 @@ This file represents all the HTML templates used for the front-end. The pages in
 
 **\<\<folder\>\> instance**
 This folder creates a single instance of the relational database that the Mister Ed system uses.
+
+**\<\<file\>\> heartbeat_log.txt>>**
+The file containing the heartbeat of the system, used to track the availability of the Mister Ed.
 
 ## 5.0 Referenced Materials  
 Software Engineering Institute. "Software Architecture Documentation." Carnegie Mellon University. Available: https://wiki.sei.cmu.edu/confluence/display/SAD/Views
