@@ -64,7 +64,7 @@ This section contains the software architecture views, their respective elements
 
 This sections introduces the module views that the MisterEd system comprises of. The purpose is to follow a modular design to achieve maintainability. In turn it will ensure the architect can support reusability and scalability. 
 
-#### 3.1.1 Uses View
+#### <u> 3.1.1 Uses View </u>
 ##### Primary Presentation
 ![image](https://github.com/user-attachments/assets/59b8e24b-4691-43e9-b49a-d5f0c28d93fa)
 
