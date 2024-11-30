@@ -66,7 +66,7 @@ This section contains the software architecture views, their respective elements
 This sections introduces the module views that the MisterEd system comprises of. The purpose is to follow a modular design to achieve maintainability. In turn it will ensure the architect can support reusability and scalability. 
 
 #### 4.1.1 Top Level Module Uses View
-##### 5.1.1.1 Primary Presentation
+##### 4.1.1.1 Primary Presentation
 ![image](https://github.com/user-attachments/assets/f2cef183-6934-4b1c-a094-a2799ac89283)
 
 ##### 4.1.1.2 Element Catalog
@@ -188,8 +188,8 @@ ER:
 
 - Emergency Room Class that contains information about ER's in the MisterEd System. We record Location, Max Capacity, and Current Occupancy.
 
-### 5.2 C&C View
-#### 5.2.1 Primary Representation
+### 4.2 C&C View
+#### 4.2.1 Primary Representation
 ![image](https://github.com/user-attachments/assets/941e025f-4925-4dc5-9d23-a6a8e0ce32ed)
 
 #### 4.2.2 Element Catalog
