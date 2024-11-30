@@ -7,76 +7,47 @@
 
 ## 1.0 Documentation Roadmap
 
-### 1.1 Scope and summary
+### 1.1 Scope and summary  
 This wiki describes the architecture of the MisterED application, which is part of SENG 350 lab project. MisterED is a medical services application that keeps track of ER capacities, remotely filters patients interested in coming to the ER, and organizes patient information and post-visit notes.
 
-### 1.2 How the Document is Organized
+### 1.2 How the Document is Organized  
+**Documentation Roadmap and overview**: Serves as the software architecture document’s introduction and overview. It provides readers with a comprehensive guide on how to read the document, outlining the document’s purpose, structure, and intended audience.
 
-This architecture document is organized into the following sections:
+_**Architecture Background:**_ Provides historical context and valuable insights that designed the software architecture document. This section describes how an architectural views came to be, aiming to explain the design choices of a view and convince that the choices made are sound. In particular to the Mister Ed system architecture, it provides the functional and quality attribute requirements.
 
-#### Documentation Roadmap: 
-Provides information about this document and its intended audience. It provides the roadmap and document overview.
+_**Views and Mapping Between Views:**_ Several architecture views are described, each describing a different structure of the system. There are module views, component & connector (C&C) views, and allocation views. The architecture views are the most important part of the document. The mapping between views specify how elements in one view map to elements in another view for a few selected pairs of views.
 
-#### How a View is Documented:
-Describes how to use the template for an architecture view.
-
-#### System Overview: 
-Provides a brief description of the MisterEd application, its functional and quality attribute requirements.
-
-#### Views:
-Several architecture views are described, each in a separate wiki page. Each view describe a different structure of the system. There are module views, component & connector (C&C) views, and allocation views. The architecture views are the most important part of the document.
-
-#### Mapping Between Views: 
-Specify how elements in one view map to elements in another view for a few selected pairs of views.
-
-#### Rationale: 
-Provides information about the software architecture. It describes the background and rationale for the software architecture. It explains the constraints and influences that led to the current architecture, and it describes the major architectural approaches that have been utilized in the architecture.
-
-#### Directory:
-Contains a glossary of technical terms and acronyms used in the documentation that may not be familiar to all readers. It also contains a list of referenced materials.
+_**Directory:**_ Contains a glossary of technical terms and acronyms used in the documentation that may not be familiar to all readers. It also contains a list of referenced materials.
 
 ## 2.0 How a View is Documented
 
-Each View is organized according to the template provided by Carnegie Mellon University https://wiki.sei.cmu.edu/confluence/display/SAD/Views
+**_Primary Presentation_** is often a visual representation of the views. They include the primary elements and relationships among them that come into play during normal and ‘happy-path’ operation. In the case that the primary presentation uses a graphical notation, a key is accompanied to explain its symbology.
 
-Each View will have some or all of following subsections:
+**_Element Catalog_** includes sufficient explanations of the elements and relations in an associated primary presentation. The description of the element’s behaviour and related interfaces can also be included. In the case a primary presentation omits elements or relations, the element catalog is where they are explained.
 
+**_Context Diagram_** depicts the relationship between the system and its environment.
 
-### 2.1 Primary Presentation: 
+**_Variability Guide_** documents the variation points of the architecture. They include the options (ie. module views have various versions or parameterizations) and their respective binding time (ie. at build time, or at runtime).
 
-A visual representation of the View
+**_Glossary_** is the collection of terms and their description used in the architecture document.
 
-### 2.2 Element Catalog: 
+**_Other information_** may include authorship, references for traceability, or any other non-architectural information.
 
-A list of elements present in Primary Presentation, and their definitions
+## 3.0 Architecture Background
 
-### 2.3 Variability Guide: 
-
-Points where the system can be parameterized or reconfigured
-
-### 2.4 Other Information: 
-
-May include rationale for design decisions or a Context Diagram
-
-### 2.5 Related Views: 
-
-Parent or other related View
-
-## 4.0 Architecture Background
-
-### 4.1 Problem Definition
+### 3.1 Problem Definition
 
 Canada has a health system crisis regarding emergency departments. They are overloaded and understaffed leaving patients to wait for long periods of time. 
 
-### 4.2 Purpose
+### 3.2 Purpose
 
 The purpose of MisterEd system is to alleviate the burden on the EDs. It provides users with the opportunity to triage virtually. Upon inspection by a health care staff, the users will be enqueued to the ED and notified if they are up next for an examination from the comfort of their home. Alternatively, if their situation isn't sever, they receive personalized recommendations such as visiting the urgent care clinic, scheduling an appointment with their primary physician, or taking over-the-counter medication.
 
-### 4.3 Scope
+### 3.3 Scope
 
-TODO
+This Architecture Documentation Package provides an overview for the Mister Ed system. Particularly, within contains the critical information for the Mister Ed system, aiming to equip analysts and developers with a comprehensive understanding of the Mister Ed’s software architecture. 
 
-### 4.4 System Overview
+### 3.4 System Overview
 
 The Mister Ed system will help address overloaded and overcrowded Emergency Departments (EDs). The system will display the availability and load of an ED and assist patients in determining whether they need to visit based on a "virtual triage." If it is determined that a patient needs to visit an ED, they can wait at home until notified about availability. The system has four primary actors: Nurse, Patient, and ER Physician, each interacting with the system differently to enhance the efficiency of Emergency Departments.
 
@@ -86,19 +57,19 @@ The Nurse also has unique capabilities within the Mister Ed system. Nurses have 
 
 The ER Physician actor has access to their own version of Mister Ed, where they can view the Patient Queue, which lists patients who have completed virtual triage. From here, they can review each patient’s triage information and health history to prepare for their arrival at the ER. Additional features like creating Visit Notes for a patient's visit and providing Follow-Up Instructions will be developed if time allows.
 
-## 5.0 Views
+## 4.0 Views
 
 This section contains the software architecture views, their respective elements, and applicable information such as a context diagram or a variability guide. The views included are the Module Views, C&C Views and Allocation View.
 
-### 5.1 Module Views
+### 4.1 Module Views
 
 This sections introduces the module views that the MisterEd system comprises of. The purpose is to follow a modular design to achieve maintainability. In turn it will ensure the architect can support reusability and scalability. 
 
-#### 5.1.1 Top Level Module Uses View
+#### 4.1.1 Top Level Module Uses View
 ##### 5.1.1.1 Primary Presentation
 ![image](https://github.com/user-attachments/assets/f2cef183-6934-4b1c-a094-a2799ac89283)
 
-##### 5.1.1.2 Element Catalog
+##### 4.1.1.2 Element Catalog
 
 MisterED App:
 
@@ -132,12 +103,12 @@ sqlDB:
 
 - Database for User Information.
 
-#### 5.1.2 MisterEd Decomposition View
-##### 5.1.2.1 Primary Presentation
+#### 4.1.2 MisterEd Decomposition View
+##### 4.1.2.1 Primary Presentation
 ![image](https://github.com/user-attachments/assets/96f02c7f-6626-4cf6-a2e7-de3dc53bf489)
 
 
-##### 5.1.2.2 Element Catalog
+##### 4.1.2.2 Element Catalog
 
 MisterEd App:
 
@@ -179,11 +150,11 @@ ERavailability:
 
 - This submodule contains the functionality for Patients to view ER waiting times, capacity, and locations.
 
-#### 5.1.3 Data Model
-##### 5.1.3.1 Primary Presentation
+#### 4.1.3 Data Model
+##### 4.1.3.1 Primary Presentation
 ![image](https://github.com/user-attachments/assets/955bb6c0-c9f5-47eb-89bf-ca3de70df83b)
 
-##### 5.1.3.2 Element Catalog
+##### 4.1.3.2 Element Catalog
 
 Users:
 
@@ -221,7 +192,7 @@ ER:
 #### 5.2.1 Primary Representation
 ![image](https://github.com/user-attachments/assets/941e025f-4925-4dc5-9d23-a6a8e0ce32ed)
 
-#### 5.2.2 Element Catalog
+#### 4.2.2 Element Catalog
 
 PatientUI:
 - Interface for patients to view ER capacities, submit a triage, get notified of when to go to ED, and view notes from physician.
@@ -250,19 +221,19 @@ TriageEntry:
 Notes:
 - Stores notes added by physician after patient visit.
 
-#### 5.2.3 Context Diagram
+#### 4.2.3 Context Diagram
 ![image](https://github.com/user-attachments/assets/117ff925-50cd-4d4d-8895-c3802d50c94d)
 
 
-### 5.3 Allocation View
+### 4.3 Allocation View
 The Allocation View describes the resource distribution of the MisterEd system. Specifically, this section details the deployment view. It shows how the software components are assigned to hardware and/or execution environments in MisterEd.
 
-#### 5.3.1Primary Representation
+#### 4.3.1Primary Representation
 <p align="center">
   <img src="https://github.com/user-attachments/assets/3a3c9dec-37c2-4ab6-90d2-fab257d753bd" />
 </p>
 
-#### 5.3.2 Element Catalog
+#### 4.3.2 Element Catalog
 
 **\<\<device\>\><ins>:User Device</ins>**  
 The client devices used to access the web application, including the patients, nurses, doctors, and admins.  
@@ -287,9 +258,13 @@ The table that stores the emergency department information.
 
 **<ins>:Triage Entry Schema</ins>**  
 The table that stores the triage information.
-## 6.0 Referenced Materials
 
-## 7.0 Glossary and Acronyms
+## 5.0 Referenced Materials  
+Software Engineering Institute. "Software Architecture Documentation." Carnegie Mellon University. Available: https://wiki.sei.cmu.edu/confluence/display/SAD/Views
+
+L. Bass, P. Clements, R. Kazman. "9.4 Documenting a View." Software Architecture in Practice, Second Edition. Available: https://people.ece.ubc.ca/matei/EECE417/BASS/ch09lev1sec4.html
+
+## 6.0 Glossary and Acronyms
 | Term  | Definition |
 | ------------- | ------------- |
 | Allocation View | A view describing how software components are mapped to hardware and execution environments. |
