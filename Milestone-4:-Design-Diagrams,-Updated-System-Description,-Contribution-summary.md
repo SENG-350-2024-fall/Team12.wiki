@@ -4,7 +4,7 @@ The Admin class was removed because due to prioritization of patient, nurse, and
   <img src="https://github.com/user-attachments/assets/6489cb8b-4706-45b1-b9b1-7a3392997b5a"><br><br>
   Figure 1. Updated Class Diagram without the Admin class
 </p>
-### Updated System Description
+###Updated System Description
 
 The Mister Ed system will help address overloaded and overcrowded Emergency Departments (EDs). The system will display the availability and load of an ED and assist patients in determining whether they need to visit based on a "virtual triage." If it is determined that a patient needs to visit an ED, they can wait at home until notified about availability. The system has four primary actors: Nurse, Patient, and ER Physician, each interacting with the system differently to enhance the efficiency of Emergency Departments.
 
