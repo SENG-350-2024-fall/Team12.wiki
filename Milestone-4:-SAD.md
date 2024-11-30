@@ -102,7 +102,7 @@ sqlDB:
 
 - Database for User Information.
 
-#### 3.1.2 Decomposition View
+#### <u> 3.1.2 Decomposition View </u>
 ##### Primary Presentation
 ![image](https://github.com/user-attachments/assets/96f02c7f-6626-4cf6-a2e7-de3dc53bf489)
 
@@ -149,7 +149,7 @@ ERavailability:
 
 - This submodule contains the functionality for Patients to view ER waiting times, capacity, and locations.
 
-#### 3.1.3 Data Model
+#### <u> 3.1.3 Data Model </u>
 ##### Primary Presentation
 ![image](https://github.com/user-attachments/assets/955bb6c0-c9f5-47eb-89bf-ca3de70df83b)
 
@@ -189,7 +189,7 @@ ER:
 
 ### 3.2 C&C Views  
 The component-and-connecter views comprise of elements at runtime and their communication vehicles among components.
-#### 3.2.1 Client Server
+#### <u> 3.2.1 Client Server </u>
 ##### Primary Representation
 ![image](https://github.com/user-attachments/assets/941e025f-4925-4dc5-9d23-a6a8e0ce32ed)
 
@@ -225,7 +225,7 @@ Notes:
 ##### Context Diagram
 ![image](https://github.com/user-attachments/assets/117ff925-50cd-4d4d-8895-c3802d50c94d)
 
-#### Data Flow
+#### <u> Data Flow </u>
 ##### Primary Presentation
 ![Data Flow Diagram](https://github.com/user-attachments/assets/ecaff028-1e18-4e74-929e-01d781ea64bb)
 
@@ -246,7 +246,7 @@ In-Person Triage:
 ### 3.3 Allocation View
 The Allocation View describes the resource distribution of the MisterEd system. Specifically, this section details the deployment view. It shows how the software components are assigned to hardware and/or execution environments in MisterEd.
 
-#### 3.3.1 Deployment View
+#### <u> 3.3.1 Deployment View </u>
 ##### Primary Representation
 <p align="center">
   <img src="https://github.com/user-attachments/assets/3a3c9dec-37c2-4ab6-90d2-fab257d753bd" />
@@ -278,7 +278,7 @@ The table that stores the emergency department information.
 **<ins>:Triage Entry Schema</ins>**  
 The table that stores the triage information.
 
-#### 3.3.2 Implementation View
+#### <u> 3.3.2 Implementation View </u>
 ##### Primary Presentation
 <p align="center">
   <img src="https://github.com/user-attachments/assets/56432e5a-b590-48b0-a13a-725316ba2a18" />
