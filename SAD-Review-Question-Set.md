@@ -52,3 +52,5 @@ Both reviews suggested:
 - Give more detail on scalability.
 
 From this we changed:
+- C&C sockets
+- Module view descriptions
