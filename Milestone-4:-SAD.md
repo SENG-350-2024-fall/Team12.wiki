@@ -225,6 +225,23 @@ Notes:
 ##### 3.2.1.3 Context Diagram
 ![image](https://github.com/user-attachments/assets/117ff925-50cd-4d4d-8895-c3802d50c94d)
 
+#### Data Flow
+##### Primary Presentation
+![Data Flow Diagram](https://github.com/user-attachments/assets/ecaff028-1e18-4e74-929e-01d781ea64bb)
+
+##### Element Catalog
+
+Login Process:
+- The Login Process details the run time process of how the system will handle user logins. Involves steps Enter Account Credentials, and Verify Account Authorization.
+
+Triage Process:
+- The Triage Process details the run time process of how the system will handle Patients being triaged. Involves steps Answer Questionnaire, Diagnose Patient, Validate Virtual Triage, and Update Patient History.
+
+Queue Process:
+- The Queue Process details the run time process of how the system will handle enqueueing Patient Triage Forms. Involves steps Enter Queue, and Notify Patient.
+
+In-Person Triage:
+- The In-Person Triage Process details the run time process of how the system will be set up to handle patients being treated by Doctors. Involves steps Check Patient History, and Update Patient History.
 
 ### 3.3 Allocation View
 The Allocation View describes the resource distribution of the MisterEd system. Specifically, this section details the deployment view. It shows how the software components are assigned to hardware and/or execution environments in MisterEd.
