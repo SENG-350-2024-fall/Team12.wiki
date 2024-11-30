@@ -49,5 +49,6 @@ Based on the results of the second review we learned:
 
 Both reviews suggested:
 - Label arrows for clarity.
+- Give more detail on scalability.
 
 From this we changed:
