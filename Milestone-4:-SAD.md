@@ -189,10 +189,10 @@ ER:
 - Emergency Room Class that contains information about ER's in the MisterEd System. We record Location, Max Capacity, and Current Occupancy.
 
 ### 4.2 C&C View
-#### 4.2.1 Primary Representation
+##### 4.2.1.1 Primary Representation
 ![image](https://github.com/user-attachments/assets/941e025f-4925-4dc5-9d23-a6a8e0ce32ed)
 
-#### 4.2.2 Element Catalog
+##### 4.2.1.2 Element Catalog
 
 PatientUI:
 - Interface for patients to view ER capacities, submit a triage, get notified of when to go to ED, and view notes from physician.
@@ -221,19 +221,20 @@ TriageEntry:
 Notes:
 - Stores notes added by physician after patient visit.
 
-#### 4.2.3 Context Diagram
+##### 4.2.1.3 Context Diagram
 ![image](https://github.com/user-attachments/assets/117ff925-50cd-4d4d-8895-c3802d50c94d)
 
 
 ### 4.3 Allocation View
 The Allocation View describes the resource distribution of the MisterEd system. Specifically, this section details the deployment view. It shows how the software components are assigned to hardware and/or execution environments in MisterEd.
 
-#### 4.3.1Primary Representation
+#### 4.3.1 Deployment View
+##### 4.3.1 Primary Representation
 <p align="center">
   <img src="https://github.com/user-attachments/assets/3a3c9dec-37c2-4ab6-90d2-fab257d753bd" />
 </p>
 
-#### 4.3.2 Element Catalog
+##### 4.3.2 Element Catalog
 
 **\<\<device\>\><ins>:User Device</ins>**  
 The client devices used to access the web application, including the patients, nurses, doctors, and admins.  
@@ -258,6 +259,31 @@ The table that stores the emergency department information.
 
 **<ins>:Triage Entry Schema</ins>**  
 The table that stores the triage information.
+
+#### 4.3.2 Implementation View
+##### 4.3.2.1 Primary Presentation
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/a2a54613-5b97-4fed-9049-6038054e7ef3" />
+</p>
+
+##### 4.3.2.2 Element Catalog
+**\<\<artifact\>\> app.py**
+This includes all the classes and back-end code required for the Mister Ed system functionality.
+
+**\<\<folder\>\> static**
+This folder contains all the necessary CSS templates that style the front-end.
+
+**\<\<files\>\> allCSSFiles.css**
+This file represents all the CSS stylesheets used for the front-end. A general stylesheet is used when possible, otherwise separate stylesheets are used for the associated template.
+
+**\<\<folder\>\> templates**
+This folder contains all the necessary HTML templates that the Mister Ed system renders.
+
+**\<\<files\>\> allHTMLTemplate.html**
+This file represents all the HTML templates used for the front-end. The pages included in this scope are the: login, registration, patient, nurse, doctor, and admin dashboard, emergency departments, and the triage form.
+
+**\<\<folder\>\> instance**
+This folder creates a single instance of the relational database that the Mister Ed system uses.
 
 ## 5.0 Referenced Materials  
 Software Engineering Institute. "Software Architecture Documentation." Carnegie Mellon University. Available: https://wiki.sei.cmu.edu/confluence/display/SAD/Views
