@@ -187,8 +187,8 @@ ER:
 
 - Emergency Room Class that contains information about ER's in the MisterEd System. We record Location, Max Capacity, and Current Occupancy.
 
-### 3.2 C&C View  
-The component-and-connecter view comprise of elements at runtime and their communication vehicles among components.
+### 3.2 C&C Views  
+The component-and-connecter views comprise of elements at runtime and their communication vehicles among components.
 #### 3.2.1 Client Server
 ##### 3.2.1.1 Primary Representation
 ![image](https://github.com/user-attachments/assets/941e025f-4925-4dc5-9d23-a6a8e0ce32ed)
