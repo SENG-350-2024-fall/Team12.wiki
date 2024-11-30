@@ -65,10 +65,10 @@ This section contains the software architecture views, their respective elements
 This sections introduces the module views that the MisterEd system comprises of. The purpose is to follow a modular design to achieve maintainability. In turn it will ensure the architect can support reusability and scalability. 
 
 #### 3.1.1 Uses View
-##### 3.1.1.1 Primary Presentation
+##### Primary Presentation
 ![image](https://github.com/user-attachments/assets/59b8e24b-4691-43e9-b49a-d5f0c28d93fa)
 
-##### 3.1.1.2 Element Catalog
+##### Element Catalog
 
 MisterED App:
 
@@ -103,11 +103,11 @@ sqlDB:
 - Database for User Information.
 
 #### 3.1.2 Decomposition View
-##### 3.1.2.1 Primary Presentation
+##### Primary Presentation
 ![image](https://github.com/user-attachments/assets/96f02c7f-6626-4cf6-a2e7-de3dc53bf489)
 
 
-##### 3.1.2.2 Element Catalog
+##### Element Catalog
 
 MisterEd App:
 
@@ -150,10 +150,10 @@ ERavailability:
 - This submodule contains the functionality for Patients to view ER waiting times, capacity, and locations.
 
 #### 3.1.3 Data Model
-##### 3.1.3.1 Primary Presentation
+##### Primary Presentation
 ![image](https://github.com/user-attachments/assets/955bb6c0-c9f5-47eb-89bf-ca3de70df83b)
 
-##### 3.1.3.2 Element Catalog
+##### Element Catalog
 
 Users:
 
@@ -190,10 +190,10 @@ ER:
 ### 3.2 C&C Views  
 The component-and-connecter views comprise of elements at runtime and their communication vehicles among components.
 #### 3.2.1 Client Server
-##### 3.2.1.1 Primary Representation
+##### Primary Representation
 ![image](https://github.com/user-attachments/assets/941e025f-4925-4dc5-9d23-a6a8e0ce32ed)
 
-##### 3.2.1.2 Element Catalog
+##### Element Catalog
 
 PatientUI:
 - Interface for patients to view ER capacities, submit a triage, get notified of when to go to ED, and view notes from physician.
@@ -222,7 +222,7 @@ TriageEntry:
 Notes:
 - Stores notes added by physician after patient visit.
 
-##### 3.2.1.3 Context Diagram
+##### Context Diagram
 ![image](https://github.com/user-attachments/assets/117ff925-50cd-4d4d-8895-c3802d50c94d)
 
 #### Data Flow
@@ -247,12 +247,12 @@ In-Person Triage:
 The Allocation View describes the resource distribution of the MisterEd system. Specifically, this section details the deployment view. It shows how the software components are assigned to hardware and/or execution environments in MisterEd.
 
 #### 3.3.1 Deployment View
-##### 3.3.1 Primary Representation
+##### Primary Representation
 <p align="center">
   <img src="https://github.com/user-attachments/assets/3a3c9dec-37c2-4ab6-90d2-fab257d753bd" />
 </p>
 
-##### 3.3.2 Element Catalog
+##### Element Catalog
 
 **\<\<device\>\><ins>:User Device</ins>**  
 The client devices used to access the web application, including the patients, nurses, doctors, and admins.  
@@ -279,12 +279,12 @@ The table that stores the emergency department information.
 The table that stores the triage information.
 
 #### 3.3.2 Implementation View
-##### 3.3.2.1 Primary Presentation
+##### Primary Presentation
 <p align="center">
   <img src="https://github.com/user-attachments/assets/56432e5a-b590-48b0-a13a-725316ba2a18" />
 </p>
 
-##### 3.3.2.2 Element Catalog
+##### Element Catalog
 **\<\<artifact\>\> app.py**  
 This includes all the classes and back-end code required for the Mister Ed system functionality.
 
