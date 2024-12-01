@@ -27,3 +27,8 @@ Ryan:
 - Module view diagrams
 - SAD organization and review
 - SAD peer review
+
+Nahir:
+- C&C context diagram
+- C&C component diagram and element catalog
+- Glossary
