@@ -259,39 +259,37 @@ FrontQueue
 The component-and-connecter views comprise of elements at runtime and their communication vehicles among components.
 #### <u> 3.2.1 Client Server </u>
 ##### Primary Presentation
-![image](https://github.com/user-attachments/assets/941e025f-4925-4dc5-9d23-a6a8e0ce32ed)
+![image](https://github.com/user-attachments/assets/c5fcac9c-62e6-467b-8967-eef1dd423efd)
 
 ##### Element Catalog
 
 PatientUI:
-- Interface for patients to view ER capacities, submit a triage, get notified of when to go to ED, and view notes from physician.
+- Interface for patients to view ER capacities, submit a triage, and view notes from physician.
 
 NurseUI:
-- Interface for nurses to view the triage queue and patients' submitted triage
+- Interface for nurses to view the queue of submitted triages and admit patients to the ER or not.
 
 PhysicianUI: 
-- Interface for physicians to view patients' triage information and add visit notes.
+- Interface for physicians to view patients' triage information and add patient visit notes.
 
-AdminUI:
-- Interface for admins to monitor system status.
-
-UserDatabase: 
-- Stores account credentials.
+UserCredentials: 
+- Stores account username, password, and user type.
 
 ERQueue:
-- Manages the queue for patients that need to visit the ED
+- Manages the queue for patients that need to visit the ED.
 
 TriageQueue: 
 - Manages the queue for submitted triages to be reviewed by a nurse.
 
-TriageEntry:
-- Stores a patient's triage record
+PhysicianNotes:
+- Stores notes added by physician when patient visits the ER.
 
-Notes:
-- Stores notes added by physician after patient visit.
+ERData:
+- Stores name, location, capacity, and current occupancy of EDs.
 
 ##### Context Diagram
-![image](https://github.com/user-attachments/assets/117ff925-50cd-4d4d-8895-c3802d50c94d)
+This context diagram is a high level representation of how the MisterED system interacts with external actors. 
+![image](https://github.com/user-attachments/assets/1b37742a-1ac0-40fe-add9-46c43c3b327c)
 
 #### <u> Data Flow </u>
 ##### Primary Presentation
