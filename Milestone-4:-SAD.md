@@ -187,10 +187,78 @@ ER:
 
 - Emergency Room Class that contains information about ER's in the MisterEd System. We record Location, Max Capacity, and Current Occupancy.
 
+#### <u> 3.1.4 Generalization View <\u>
+##### Primary Presentation
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/6489cb8b-4706-45b1-b9b1-7a3392997b5a"><br><br>
+  Figure 1. Updated Class Diagram without the Admin class
+</p>
+
+##### Element Catalog  
+Mister Ed
+- Contains the necessary fields and functions the system may need. It composes of the Queue, Capacity, and PatientVisit.
+
+DashboardFactory
+- Implements the Factory Pattern for the various dashboards required for the system.
+
+PatientDashboardFactory
+- The class responsible for creating the patient's dashboard.
+
+NurseDashboardFactory
+- The class responsible for creating the nurse's dashboard.
+
+<<interface>>dashboard
+- The interface for all dashboards.
+
+PatientDashboard
+- The concrete patient dashboard.
+
+NurseDashboard
+- The concrete nurse dashboard.
+
+Queue
+- The queue which a patient object may be put in.
+
+Capacity
+- Keeps track of the capacity of an emergency department.
+
+PatientVisit
+- Any notes regarding a patient's visit to an emergency department is maintained by this class.
+
+Account
+- The accounts through that users use to interact with Mister Ed.
+
+Patient
+- Inherits from Account Class and contains the necessary fields and functions a patient user may have/need.
+
+Nurse
+- Inherits from Account Class and contains the necessary fields and functions a nurse user may have/need.
+
+Doctor
+- Inherits from Account Class and contains the necessary fields and functions a doctor user may have/need.
+
+PatientTriageForm
+- Implementation of a State Pattern. Information relevant to a patient's triage are maintained by this class.
+
+PatientEDQueue
+- Implementation of a State Pattern. Information relevant to a patient's status in a queue for an ED is maintained by this class.
+
+<<interface>>state
+- The interface for PatientTriageForm and PatientEDQueue
+
+OutQueue
+- The state of being out of a queue.
+
+InQueue
+- The state of being in a queue.
+
+FrontQueue
+- The state of being at the front of a queue.
+
 ### 3.2 C&C Views  
 The component-and-connecter views comprise of elements at runtime and their communication vehicles among components.
 #### <u> 3.2.1 Client Server </u>
-##### Primary Representation
+##### Primary Presentation
 ![image](https://github.com/user-attachments/assets/941e025f-4925-4dc5-9d23-a6a8e0ce32ed)
 
 ##### Element Catalog
