@@ -22,3 +22,8 @@ Mateya:
 - Module view diagrams
 - Module part of SAD
 - Advice for the SAD question set
+
+Ryan:
+- Module view diagrams
+- SAD organization and review
+- SAD peer review
