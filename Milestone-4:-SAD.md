@@ -309,7 +309,7 @@ Queue Process:
 In-Person Triage:
 - The In-Person Triage Process details the run time process of how the system will be set up to handle patients being treated by Doctors. Involves steps Check Patient History, and Update Patient History.
 
-### 3.3 Allocation View
+### 3.3 Allocation Views
 The Allocation View describes the resource distribution of the MisterEd system. Specifically, this section details the deployment view. It shows how the software components are assigned to hardware and/or execution environments in MisterEd.
 
 #### <u> 3.3.1 Deployment View </u>
