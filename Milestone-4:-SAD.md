@@ -149,7 +149,7 @@ ERavailability:
 
 - This submodule contains the functionality for Patients to view ER waiting times, capacity, and locations.
 
-#### <u> 3.1.3 Data Model </u>
+#### <u> 3.1.3 Data Model View </u>
 ##### Primary Presentation
 ![image](https://github.com/user-attachments/assets/955bb6c0-c9f5-47eb-89bf-ca3de70df83b)
 
@@ -187,7 +187,7 @@ ER:
 
 - Emergency Room Class that contains information about ER's in the MisterEd System. We record Location, Max Capacity, and Current Occupancy.
 
-#### <u> 3.1.4 Generalization View <\u>
+#### <u> 3.2.1 Generalization View </u>
 ##### Primary Presentation
 <p align="center">
   <img src="https://github.com/user-attachments/assets/6489cb8b-4706-45b1-b9b1-7a3392997b5a"><br><br>
@@ -257,7 +257,7 @@ FrontQueue
 
 ### 3.2 C&C Views  
 The component-and-connecter views comprise of elements at runtime and their communication vehicles among components.
-#### <u> 3.2.1 Client Server </u>
+#### <u> 3.2.1 Client-Server View </u>
 ##### Primary Presentation
 ![image](https://github.com/user-attachments/assets/c5fcac9c-62e6-467b-8967-eef1dd423efd)
 
@@ -291,7 +291,7 @@ ERData:
 This context diagram is a high level representation of how the MisterED system interacts with external actors. 
 ![image](https://github.com/user-attachments/assets/1b37742a-1ac0-40fe-add9-46c43c3b327c)
 
-#### <u> Data Flow </u>
+#### <u> 3.2.2 Data Flow View </u>
 ##### Primary Presentation
 ![Data Flow Diagram](https://github.com/user-attachments/assets/ecaff028-1e18-4e74-929e-01d781ea64bb)
 
