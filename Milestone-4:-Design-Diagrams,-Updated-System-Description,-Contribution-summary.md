@@ -32,3 +32,7 @@ Nahir:
 - C&C context diagram
 - C&C component diagram and element catalog
 - Glossary
+
+Josephine:
+- Allocation part of SAD
+- Documentation Roadmap
